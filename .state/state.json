@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-11-27T14:59:21+00:00",
-  "last_run_ict": "2026-11-27T21:58:52+07:00",
+  "last_run_utc": "2026-11-30T00:31:34+00:00",
+  "last_run_ict": "2026-11-30T07:30:59+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -1.04,
+    "tip_mom_13612_pct": -1.14,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -1.04% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -1.14% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": 0.67,
-      "NQ=F": 0.69
+      "ES=F": 2.04,
+      "NQ=F": 3.31
     },
-    "description": "NORMAL: ES=F +0.67% | NQ=F +0.69% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +2.04% | NQ=F +3.31% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -47,30 +47,32 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 16.0,
-      "raw_score": 16.0,
-      "price": 195.73,
-      "chg_pct": 0.61,
-      "dist_ema50_pct": -3.49,
-      "dist_ema200_pct": -1.52,
+      "score": 21.0,
+      "raw_score": 21.0,
+      "price": 197.66,
+      "chg_pct": 1.6,
+      "dist_ema50_pct": -2.58,
+      "dist_ema200_pct": -0.56,
       "bull_stack": false,
-      "rsi": 41.8,
-      "adx": 24.6,
-      "hv20": 29.5,
+      "rsi": 45.2,
+      "adx": 24.3,
+      "hv20": 30.1,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
-      "news": [],
-      "ai_analysis": "สัญญาณ Canary สั่งถือเงินสด 100% ขณะที่ราคาต่ำกว่า EMA200 1.5% และ RSI อยู่ที่ 41.8 ต้องรอให้ราคากลับมายืนเหนือ EMA200 และสัญญาณมหภาคฟื้นตัว",
+      "news": [
+        "Investing For Children And Grandchildren: The 70/20/10 Portfolio That Outlasts Storms"
+      ],
+      "ai_analysis": "คะแนนต่ำ 21.0 หลุดใต้ EMA200 สั่งถือเงินสดหลบภัย ต้องรอให้ราคาขึ้นยืนเหนือ EMA200 เพื่อรีเซ็ตเทรนด์ขาขึ้น",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
         "trend_strength": 0.0,
         "momentum_macd": 4.0,
-        "momentum_rsi": 0.0,
+        "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-11-27T21:58:53+07:00",
+      "updated_at": "2026-11-30T07:30:59+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,23 +93,23 @@
       },
       "score": 16.0,
       "raw_score": 16.0,
-      "price": 781.85,
-      "chg_pct": 0.07,
-      "dist_ema50_pct": -3.51,
-      "dist_ema200_pct": -1.35,
+      "price": 786.42,
+      "chg_pct": 0.66,
+      "dist_ema50_pct": -2.97,
+      "dist_ema200_pct": -0.78,
       "bull_stack": false,
-      "rsi": 42.6,
+      "rsi": 44.4,
       "adx": 26.0,
-      "hv20": 27.3,
+      "hv20": 27.5,
       "chop_capped": false,
       "breakdown": true,
       "breakdown_reason": "Strong downward impulse below EMA200",
       "news": [
-        "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday Amid Technology Stock Rebound",
-        "JEPI Gets the Attention. JPMorgan’s 0.12% Quality ETF Has Quietly Grown Past $9 Billion",
-        "Down 26% This Year, Is It Time to Buy Salesforce Stock Before Earnings?"
+        "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made",
+        "Jordi Visser Expects a “V Bottom” for Stocks, Not a Long Slump",
+        "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?"
       ],
-      "ai_analysis": "โครงสร้างขาลงชัดเจนและต่ำกว่า EMA200 1.4% พร้อมแรงส่งขาลง ADX 26.0 จึงต้องถือเงินสดจนกว่าราคาจะทะลุกลับไปยืนเหนือ EMA200 ได้",
+      "ai_analysis": "โครงสร้างขาลงแรงหลุด EMA200 ร่วมกับสัญญาณ Canary ล็อกเงินสด จะกลับตัวเมื่อราคาทะลุผ่าน EMA200 พร้อม RSI เกิน 50",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -116,7 +118,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-11-27T21:58:54+07:00",
+      "updated_at": "2026-11-30T07:31:00+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -137,23 +139,23 @@
       },
       "score": 16.0,
       "raw_score": 16.0,
-      "price": 638.59,
-      "chg_pct": 0.74,
-      "dist_ema50_pct": -7.21,
-      "dist_ema200_pct": -6.07,
+      "price": 650.99,
+      "chg_pct": 2.69,
+      "dist_ema50_pct": -5.48,
+      "dist_ema200_pct": -4.27,
       "bull_stack": false,
-      "rsi": 40.2,
-      "adx": 32.6,
-      "hv20": 47.9,
+      "rsi": 44.0,
+      "adx": 32.3,
+      "hv20": 49.1,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -6.1% below EMA200",
+      "breakdown_reason": "Price -4.3% below EMA200",
       "news": [
-        "Investors Buy the November Dip: VOO, QQQ Head for Record Monthly Inflows",
-        "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Wall Street Returns to Wrap Up Holiday-Shortened Week — SPCX, PANW, HPQ In Focu",
-        "What To Expect From November 2026's Job Report"
+        "ROCQ: Built For A Sideways Nasdaq, But The Cushion Is Thin",
+        "The November Jobs Report May Hand The Market A Big Surprise",
+        "AI Bubble Burst Is The Headline, But Not In The Fundamentals"
       ],
-      "ai_analysis": "โครงสร้างพังรุนแรงโดยราคาต่ำกว่า EMA200 ถึง 6.1% และ ADX 32.6 ยืนยันเทรนด์ขาลง ต้องรอราคากลับมายืนเหนือ EMA200 และ RSI ฟื้นตัวเกิน 50",
+      "ai_analysis": "ราคาต่ำกว่า EMA200 ถึง 4.3% และ ADX 32.3 ยืนยันเทรนด์ลงแรง ต้องรอราคาเบรกทะลุ EMA200 ขึ้นไปจึงจะพิจารณาซื้อ",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -162,7 +164,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-11-27T21:58:55+07:00",
+      "updated_at": "2026-11-30T07:31:02+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -183,23 +185,21 @@
       },
       "score": 8.0,
       "raw_score": 8.0,
-      "price": 333.1,
-      "chg_pct": 1.73,
-      "dist_ema50_pct": -8.74,
-      "dist_ema200_pct": -13.43,
+      "price": 334.4,
+      "chg_pct": 2.12,
+      "dist_ema50_pct": -8.39,
+      "dist_ema200_pct": -13.1,
       "bull_stack": false,
-      "rsi": 36.5,
+      "rsi": 37.5,
       "adx": 31.1,
-      "hv20": 34.9,
+      "hv20": 35.2,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -13.4% below EMA200",
+      "breakdown_reason": "Price -13.1% below EMA200",
       "news": [
-        "KGLD Pays, While I Wait For Gold And The Leading Signals Of Its Comeback",
-        "Commodities: Copper And Gold Rebound While Oil Extends Gains",
-        "Pawn Shops Are Booming, But Gold, Not Desperation, Is Doing The Heavy Lifting"
+        "The Next Decade Belongs To Boring Cash Flow"
       ],
-      "ai_analysis": "ราคาดิ่งลึกต่ำกว่า EMA200 ถึง 13.4% พร้อม RSI อ่อนแรงที่ 36.5 จึงต้องหลบภัยในเงินสดจนกว่าราคาจะกลับมายืนเหนือ EMA200 ได้อย่างมั่นคง",
+      "ai_analysis": "โครงสร้างพังรุนแรงหลุด EMA200 ถึง 13.1% สั่งล็อกเงินสด 100% ต้องเห็นการสร้างฐานและยืนเหนือ EMA200 ถึงจะกลับตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -208,7 +208,7 @@
         "momentum_rsi": 0.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-11-27T21:58:56+07:00",
+      "updated_at": "2026-11-30T07:31:03+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -229,23 +229,23 @@
       },
       "score": 16.0,
       "raw_score": 16.0,
-      "price": 426.04,
-      "chg_pct": 0.85,
-      "dist_ema50_pct": -16.86,
-      "dist_ema200_pct": -16.38,
+      "price": 440.06,
+      "chg_pct": 4.17,
+      "dist_ema50_pct": -14.22,
+      "dist_ema200_pct": -13.65,
       "bull_stack": false,
-      "rsi": 37.8,
-      "adx": 36.6,
-      "hv20": 93.5,
+      "rsi": 41.1,
+      "adx": 36.4,
+      "hv20": 95.2,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -16.4% below EMA200",
+      "breakdown_reason": "Price -13.7% below EMA200",
       "news": [
-        "What Is Going on With Taiwan Semiconductor Stock on Friday?",
-        "3 Tech Stocks To Buy And 2 To Avoid Amid AI Uncertainty",
-        "'Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang' - Bloomberg Exclusive"
+        "This Feels Like 2018 All Over Again",
+        "3 Leveraged ETFs Show How an 18% Chip Sell-Off Can Turn Into a Nearly 50% Loss",
+        "SPMO: My Top Pick For Momentum Is On Sale"
       ],
-      "ai_analysis": "โครงสร้างเสียหายหนักด้วยราคาต่ำกว่า EMA200 ถึง 16.4% และ ADX 36.6 ต้องถือเงินสด 100% จนกว่าราคาจะกลับตัวมายืนเหนือ EMA200 และสัญญาณ Canary ปลดล็อก",
+      "ai_analysis": "ดิ่งหนักหลุด EMA200 ถึง 13.7% และ ADX 36.4 ชี้เทรนด์ลงแข็งแกร่ง ถือเงินสดจนกว่าราคาจะทลายแนวต้าน EMA200 ขึ้นมาได้",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -254,7 +254,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-11-27T21:58:57+07:00",
+      "updated_at": "2026-11-30T07:31:04+07:00",
       "weight": 0.0
     }
   }
