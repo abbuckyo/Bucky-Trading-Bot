@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-03T00:31:02+00:00",
-  "last_run_ict": "2026-12-03T07:30:50+07:00",
+  "last_run_utc": "2026-12-04T00:31:17+00:00",
+  "last_run_ict": "2026-12-04T07:31:04+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -2.56,
+    "tip_mom_13612_pct": -2.69,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -2.56% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -2.69% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": -0.42,
-      "NQ=F": -1.09
+      "ES=F": -0.26,
+      "NQ=F": 0.6
     },
-    "description": "NORMAL: ES=F -0.42% | NQ=F -1.09% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F -0.26% | NQ=F +0.60% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -49,19 +49,19 @@
       },
       "score": 38.0,
       "raw_score": 38.0,
-      "price": 200.55,
-      "chg_pct": 0.26,
-      "dist_ema50_pct": -0.97,
-      "dist_ema200_pct": 0.88,
+      "price": 200.72,
+      "chg_pct": 0.08,
+      "dist_ema50_pct": -0.85,
+      "dist_ema200_pct": 0.96,
       "bull_stack": false,
-      "rsi": 50.2,
-      "adx": 24.1,
-      "hv20": 29.9,
+      "rsi": 50.5,
+      "adx": 23.9,
+      "hv20": 29.2,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [],
-      "ai_analysis": "สัญญาณ HAA TIP Canary สั่งล็อกเงินสด 100% แม้ราคาทรงตัวเหนือ EMA200 เล็กน้อย (+0.9%) แต่โมเมนตัมอ่อนแอ (คะแนน 38) ต้องรอ Canary กลับตัวและราคาทะลุแนวต้านชัดเจน",
+      "ai_analysis": "สัญญาณ Canary สั่งล็อกเงินสดหลบภัยแม้ราคายังยืนเหนือ EMA200 เล็กน้อย โดยจะกลับตัวเป็นบวกเมื่อสัญญาณมหภาคคลี่คลายและคะแนนโมเมนตัมฟื้นตัวชัดเจน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 16.0,
@@ -70,7 +70,7 @@
         "momentum_rsi": 10.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-03T07:30:51+07:00",
+      "updated_at": "2026-12-04T07:31:05+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,23 +91,23 @@
       },
       "score": 33.0,
       "raw_score": 33.0,
-      "price": 799.8,
-      "chg_pct": 1.02,
-      "dist_ema50_pct": -1.18,
-      "dist_ema200_pct": 0.9,
+      "price": 800.04,
+      "chg_pct": 0.03,
+      "dist_ema50_pct": -1.1,
+      "dist_ema200_pct": 0.92,
       "bull_stack": false,
-      "rsi": 49.8,
-      "adx": 24.6,
-      "hv20": 27.8,
+      "rsi": 49.9,
+      "adx": 23.6,
+      "hv20": 27.2,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "The World’s Greatest Stock Picker’s Lasting Lesson: Don’t Pick Stocks",
-        "Fear Is Draining Out of the Stock Market at a Pace Rarely Seen in 36 Years",
-        "The Job Market Is Heating Up Again, and the Fed Is Set to Hike Next Week"
+        "Holding Nvidia At $152? Some Recoveries Took Years",
+        "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
+        "Are Bonds The Real Fed Hike Risk For 60/40?"
       ],
-      "ai_analysis": "ระบบสั่งถือเงินสดตามสัญญาณ Canary แม้ตลาดแรงงานร้อนแรงและราคายืนเหนือ EMA200 (+0.9%) แต่คะแนนโมเมนตัมต่ำ (33) ต้องรอ Canary ฟื้นตัวและยืนเหนือ EMA200 มั่นคง",
+      "ai_analysis": "ระบบสั่งถือเงินสดตามสัญญาณ Canary แม้ดัชนียังทรงตัวเหนือ EMA200 และ RSI เป็นกลาง ต้องรอสัญญาณหลบภัยปลดล็อกพร้อมแรงซื้อดันคะแนนฟื้นตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 16.0,
@@ -116,7 +116,7 @@
         "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-03T07:30:52+07:00",
+      "updated_at": "2026-12-04T07:31:06+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -136,33 +136,33 @@
         "corrupt_first_seen_ict": null
       },
       "score": 25.0,
-      "raw_score": 29.0,
-      "price": 666.26,
-      "chg_pct": -0.56,
-      "dist_ema50_pct": -2.88,
-      "dist_ema200_pct": -1.96,
+      "raw_score": 34.0,
+      "price": 672.16,
+      "chg_pct": 0.89,
+      "dist_ema50_pct": -1.94,
+      "dist_ema200_pct": -1.08,
       "bull_stack": false,
-      "rsi": 48.6,
-      "adx": 29.3,
+      "rsi": 50.4,
+      "adx": 28.0,
       "hv20": 48.3,
       "chop_capped": false,
       "breakdown": true,
       "breakdown_reason": "Strong downward impulse below EMA200",
       "news": [
-        "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan Victory’ After Permitting Reform Bi",
-        "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
-        "Stock Market: Will S&P 500 Open Up or Down Today?"
+        "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Iran’s Operation Economic Outcast— CRM",
+        "'Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.' - CNBC Exclusive",
+        "IonQ Stock Is Soaring Thursday: What's Going On?"
       ],
-      "ai_analysis": "โครงสร้างขาลงชัดเจน (ราคาต่ำกว่า EMA200 -2.0%, ADX 29.3) สอดคล้องกับสัญญาณ Canary ให้ถือเงินสด ต้องรอราคากลับมายืนเหนือ EMA200 และ Canary ปลดล็อก",
+      "ai_analysis": "โครงสร้างราคาพังลงต่ำกว่า EMA200 พร้อมแรงส่งขาลงชัดเจนและติดล็อก Canary ต้องรอราคากลับมายืนเหนือ EMA200 และสัญญาณมหภาคฟื้นตัวจึงจะกลับเข้าลงทุน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
         "trend_strength": 0.0,
         "momentum_macd": 12.0,
-        "momentum_rsi": 5.0,
+        "momentum_rsi": 10.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-03T07:30:53+07:00",
+      "updated_at": "2026-12-04T07:31:07+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -181,34 +181,32 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 8.0,
-      "raw_score": 8.0,
-      "price": 335.41,
-      "chg_pct": 1.45,
-      "dist_ema50_pct": -7.19,
-      "dist_ema200_pct": -12.48,
+      "score": 21.0,
+      "raw_score": 21.0,
+      "price": 342.82,
+      "chg_pct": 2.21,
+      "dist_ema50_pct": -4.95,
+      "dist_ema200_pct": -10.46,
       "bull_stack": false,
-      "rsi": 39.8,
-      "adx": 32.7,
-      "hv20": 33.2,
+      "rsi": 45.6,
+      "adx": 31.9,
+      "hv20": 31.2,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -12.5% below EMA200",
+      "breakdown_reason": "Price -10.5% below EMA200",
       "news": [
-        "Gold and Silver Prices Just Fell for a Third Straight Month",
-        "When Gold Slips, How Far Does Hecla Stock Fall?",
-        "4 Reasons to Buy Gold ETFs Despite Fed Rate Hike Worries"
+        "Bitcoin Crashes Below $53,000, Gold and Silver Surge — Peter Schiff Says Markets Are ‘Acting Rationally’"
       ],
-      "ai_analysis": "โครงสร้างพังรุนแรง ราคาดิ่งต่ำกว่า EMA200 ถึง -12.5% (ADX 32.7, RSI 39.8) กดดันจากความกังวล Fed ขึ้นดอกเบี้ย ต้องรอราคาฟื้นตัวกลับมายืนเหนือ EMA200 ให้ได้ก่อน",
+      "ai_analysis": "ราคาทรุดตัวต่ำกว่า EMA200 ถึง 10.5% ด้วยแนวโน้มขาลงที่แข็งแกร่งและติดล็อก Canary ต้องรอการสร้างฐานและกลับมายืนเหนือเส้นค่าเฉลี่ยหลักได้ก่อน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 4.0,
-        "momentum_rsi": 0.0,
+        "momentum_macd": 12.0,
+        "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-03T07:30:55+07:00",
+      "updated_at": "2026-12-04T07:31:08+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -227,34 +225,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 12.0,
-      "raw_score": 12.0,
-      "price": 455.42,
-      "chg_pct": -2.51,
-      "dist_ema50_pct": -10.12,
-      "dist_ema200_pct": -10.36,
+      "score": 17.0,
+      "raw_score": 17.0,
+      "price": 469.17,
+      "chg_pct": 3.02,
+      "dist_ema50_pct": -7.14,
+      "dist_ema200_pct": -7.59,
       "bull_stack": false,
-      "rsi": 44.9,
-      "adx": 33.4,
-      "hv20": 94.1,
+      "rsi": 48.0,
+      "adx": 32.1,
+      "hv20": 94.6,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -10.4% below EMA200",
+      "breakdown_reason": "Price -7.6% below EMA200",
       "news": [
-        "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
-        "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday?",
-        "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus"
+        "Chip Stocks Just Had Their Best Start to December Since 1997",
+        "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+        "Own AMD? Watch Chip Stocks, Not Nvidia"
       ],
-      "ai_analysis": "โครงสร้างขาลงแข็งแกร่ง ราคาต่ำกว่า EMA200 ถึง -10.4% (ADX 33.4) แม้มีแรงซื้อหุ้น AI เข้ามาบ้าง ต้องรอ Canary ปลดล็อกและราคาทะลุกลับมายืนเหนือ EMA200",
+      "ai_analysis": "โครงสร้างพังชัดเจนจากราคาที่ร่วงต่ำกว่า EMA200 ถึง 7.6% พร้อมแรงกดดันขาลง ต้องรอสัญญาณ Canary ปลดล็อกและราคาฟื้นตัวกลับมายืนเหนือ EMA200",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
         "momentum_macd": 12.0,
-        "momentum_rsi": 0.0,
+        "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-03T07:30:56+07:00",
+      "updated_at": "2026-12-04T07:31:10+07:00",
       "weight": 0.0
     }
   }
