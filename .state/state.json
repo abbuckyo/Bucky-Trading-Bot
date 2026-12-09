@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-08T00:31:03+00:00",
-  "last_run_ict": "2026-12-08T07:30:50+07:00",
+  "last_run_utc": "2026-12-09T00:31:10+00:00",
+  "last_run_ict": "2026-12-09T07:30:49+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -2.18,
+    "tip_mom_13612_pct": -2.15,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -2.18% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -2.15% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": -0.09,
-      "NQ=F": -0.0
+      "ES=F": 0.09,
+      "NQ=F": 0.43
     },
-    "description": "NORMAL: ES=F -0.09% | NQ=F -0.00% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +0.09% | NQ=F +0.43% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -47,32 +47,32 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 20.0,
-      "raw_score": 20.0,
-      "price": 196.75,
-      "chg_pct": -0.76,
-      "dist_ema50_pct": -2.63,
-      "dist_ema200_pct": -1.03,
+      "score": 25.0,
+      "raw_score": 25.0,
+      "price": 197.58,
+      "chg_pct": 0.42,
+      "dist_ema50_pct": -2.14,
+      "dist_ema200_pct": -0.6,
       "bull_stack": false,
-      "rsi": 43.5,
-      "adx": 24.5,
-      "hv20": 25.9,
+      "rsi": 45.3,
+      "adx": 25.0,
+      "hv20": 24.0,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
         "Elevated Inflation And Uncertainties Weigh On Global Trade Growth In November"
       ],
-      "ai_analysis": "สัญญาณ Canary สั่งถือเงินสด 100% หลังราคาหลุด EMA200 เล็กน้อยและโมเมนตัมอ่อนแรง ต้องรอราคาทวงคืน EMA200 พร้อมสัญญาณ Canary กลับเป็นบวกจึงจะเข้าลงทุน",
+      "ai_analysis": "ระบบสั่งถือเงินสดตามสัญญาณเตือนภัยหลังราคาหลุดใต้ EMA200 เล็กน้อย โดยต้องรอให้ราคากลับมายืนเหนือเส้น EMA200 ได้อย่างมั่นคงก่อนพิจารณาเข้าลงทุน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
         "trend_strength": 0.0,
         "momentum_macd": 8.0,
-        "momentum_rsi": 0.0,
+        "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-08T07:30:50+07:00",
+      "updated_at": "2026-12-09T07:30:49+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,34 +91,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 25.0,
-      "raw_score": 25.0,
-      "price": 791.26,
-      "chg_pct": -1.08,
-      "dist_ema50_pct": -2.06,
-      "dist_ema200_pct": -0.19,
+      "score": 20.0,
+      "raw_score": 20.0,
+      "price": 779.88,
+      "chg_pct": -1.44,
+      "dist_ema50_pct": -3.34,
+      "dist_ema200_pct": -1.61,
       "bull_stack": false,
-      "rsi": 46.2,
-      "adx": 22.8,
+      "rsi": 41.8,
+      "adx": 23.1,
       "hv20": 25.8,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "Cisco Has Raised Its Dividend 62% Since 2017. Here’s What $1,000 Invested Then Would Be Worth Today",
-        "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-        "2027 S&P 500 Outlook: 10,000 Unlikely, But Growth And Gridlock To Push Stocks Higher"
+        "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+        "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+        "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today"
       ],
-      "ai_analysis": "ระบบล็อกเงินสด 100% ตามสัญญาณ Canary แม้ราคาเกาะอยู่ใกล้ EMA200 ที่ -0.2% ต้องรอให้ดัชนียืนเหนือเส้นค่าเฉลี่ยได้อย่างมั่นคงและสัญญาณมหภาคคลี่คลาย",
+      "ai_analysis": "ราคาหลุดต่ำกว่าเส้น EMA200 และโมเมนตัมอ่อนแรง ต้องถือเงินสดรักษาเงินต้นจนกว่าราคาจะสามารถเบรกทะลุกลับขึ้นไปยืนเหนือ EMA200 ได้",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
         "trend_strength": 0.0,
         "momentum_macd": 8.0,
-        "momentum_rsi": 5.0,
+        "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-08T07:30:52+07:00",
+      "updated_at": "2026-12-09T07:30:50+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -139,23 +139,23 @@
       },
       "score": 20.0,
       "raw_score": 20.0,
-      "price": 644.16,
-      "chg_pct": -1.57,
-      "dist_ema50_pct": -5.64,
-      "dist_ema200_pct": -5.12,
+      "price": 649.73,
+      "chg_pct": 0.86,
+      "dist_ema50_pct": -4.65,
+      "dist_ema200_pct": -4.25,
       "bull_stack": false,
-      "rsi": 42.5,
-      "adx": 26.9,
-      "hv20": 42.9,
+      "rsi": 44.5,
+      "adx": 26.5,
+      "hv20": 40.9,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -5.1% below EMA200",
+      "breakdown_reason": "Price -4.3% below EMA200",
       "news": [
-        "2027 S&P 500 Outlook: 10,000 Unlikely, But Growth And Gridlock To Push Stocks Higher",
-        "SoftBank Is In Deep Trouble, Here's Why That Could Be A Problem For Your 401(K)",
-        "2027 Outlook: A Consequential Juncture"
+        "My Market Outlook For 2027: More Bearish Than Most",
+        "One Dollar Over Wipes Out Your ACA Subsidy: A $2M 70/30 Asset-Location Blueprint",
+        "Why Portfolio Resilience Matters As The AI Trade Evolves"
       ],
-      "ai_analysis": "โครงสร้างราคาพังหลังหลุด EMA200 ลงมาถึง 5.1% ประกอบกับสัญญาณ Canary สั่งหลบภัย 100% ต้องรอราคาฟื้นตัวกลับมายืนเหนือ EMA200 ได้ก่อนจึงจะกลับตัว",
+      "ai_analysis": "โครงสร้างราคาพังชัดเจนหลังหลุด EMA200 ถึง 4.3% จำเป็นต้องล็อกเงินสดและรอจนกว่าราคาจะสร้างฐานเพื่อกลับมายืนเหนือแนวต้าน EMA200",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -164,7 +164,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-08T07:30:53+07:00",
+      "updated_at": "2026-12-09T07:30:52+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -185,23 +185,23 @@
       },
       "score": 21.0,
       "raw_score": 21.0,
-      "price": 346.38,
-      "chg_pct": -0.15,
-      "dist_ema50_pct": -3.67,
-      "dist_ema200_pct": -9.36,
+      "price": 344.61,
+      "chg_pct": -0.51,
+      "dist_ema50_pct": -4.01,
+      "dist_ema200_pct": -9.73,
       "bull_stack": false,
-      "rsi": 48.2,
-      "adx": 30.8,
-      "hv20": 31.4,
+      "rsi": 47.0,
+      "adx": 30.1,
+      "hv20": 30.3,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -9.4% below EMA200",
+      "breakdown_reason": "Price -9.7% below EMA200",
       "news": [
-        "Gold And Silver Pull Back As The Fed's Next Move Looms",
-        "Week Ahead: Fed Decision And CPI Lead A Big Macro Week",
-        "Gold And The Macro Into FOMC, & Into 2027"
+        "Higher Rates Now, Emergency Cuts Later",
+        "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?",
+        "Gold And Silver Pull Back As The Fed's Next Move Looms"
       ],
-      "ai_analysis": "แนวโน้มขาลงชัดเจนหลังราคาต่ำกว่า EMA200 ถึง 9.4% และถูกกดดันก่อนประชุมเฟด ต้องรอราคาทะลุกลับขึ้นไปยืนเหนือ EMA200 พร้อมสัญญาณ Canary ปลดล็อก",
+      "ai_analysis": "แนวโน้มขาลงรุนแรงหลุดต่ำกว่า EMA200 เกือบ 10% สั่งถือเงินสดเคร่งครัดและจะกลับเข้าซื้อเมื่อราคาพลิกกลับมายืนเหนือ EMA200 เท่านั้น",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -210,7 +210,7 @@
         "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-08T07:30:54+07:00",
+      "updated_at": "2026-12-09T07:30:53+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -231,23 +231,23 @@
       },
       "score": 8.0,
       "raw_score": 8.0,
-      "price": 423.32,
-      "chg_pct": -3.96,
-      "dist_ema50_pct": -15.27,
-      "dist_ema200_pct": -16.37,
+      "price": 422.91,
+      "chg_pct": -0.1,
+      "dist_ema50_pct": -14.84,
+      "dist_ema200_pct": -16.32,
       "bull_stack": false,
-      "rsi": 39.8,
-      "adx": 31.0,
-      "hv20": 87.3,
+      "rsi": 39.7,
+      "adx": 30.6,
+      "hv20": 84.9,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -16.4% below EMA200",
+      "breakdown_reason": "Price -16.3% below EMA200",
       "news": [
-        "The Chip Panic Is Overdone Heading Into 2027",
-        "Nvidia Needs AI To Close Pandora's Box, But Wall Street Isn't Waiting",
-        "I'm Buying AI While Payrolls Fall By 6,000"
+        "Market Outlook 2027: Forces Shaping The Next Frontier",
+        "Fed, Tech Outlooks Undergird Wall Street Pre-Bell; Asia, Europe Up",
+        "2027 Runs Through The Mag 7 And AI Labs"
       ],
-      "ai_analysis": "โครงสร้างพังรุนแรงที่สุดในพอร์ตโดยต่ำกว่า EMA200 ถึง 16.4% และโมเมนตัมอ่อนแอมาก ต้องรอสร้างฐานและกลับมายืนเหนือ EMA200 ให้ได้ก่อนจึงจะเปลี่ยนเป็นขาขึ้น",
+      "ai_analysis": "โครงสร้างขาลงเสียหายหนักจากการหลุด EMA200 ลึกถึง 16.3% ต้องล็อกถือเงินสด 100% จนกว่าจะเกิดการกลับตัวเหนือเส้นค่าเฉลี่ยระยะยาว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -256,7 +256,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-08T07:30:56+07:00",
+      "updated_at": "2026-12-09T07:30:54+07:00",
       "weight": 0.0
     }
   }
