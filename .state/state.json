@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-09T00:31:10+00:00",
-  "last_run_ict": "2026-12-09T07:30:49+07:00",
+  "last_run_utc": "2026-12-10T00:31:01+00:00",
+  "last_run_ict": "2026-12-10T07:30:48+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -2.15,
+    "tip_mom_13612_pct": -1.53,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -2.15% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -1.53% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": 0.09,
-      "NQ=F": 0.43
+      "ES=F": 0.42,
+      "NQ=F": 1.03
     },
-    "description": "NORMAL: ES=F +0.09% | NQ=F +0.43% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +0.42% | NQ=F +1.03% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -49,21 +49,19 @@
       },
       "score": 25.0,
       "raw_score": 25.0,
-      "price": 197.58,
-      "chg_pct": 0.42,
-      "dist_ema50_pct": -2.14,
-      "dist_ema200_pct": -0.6,
+      "price": 197.67,
+      "chg_pct": 0.05,
+      "dist_ema50_pct": -2.01,
+      "dist_ema200_pct": -0.55,
       "bull_stack": false,
-      "rsi": 45.3,
-      "adx": 25.0,
+      "rsi": 45.5,
+      "adx": 25.6,
       "hv20": 24.0,
       "chop_capped": false,
-      "breakdown": false,
-      "breakdown_reason": "",
-      "news": [
-        "Elevated Inflation And Uncertainties Weigh On Global Trade Growth In November"
-      ],
-      "ai_analysis": "ระบบสั่งถือเงินสดตามสัญญาณเตือนภัยหลังราคาหลุดใต้ EMA200 เล็กน้อย โดยต้องรอให้ราคากลับมายืนเหนือเส้น EMA200 ได้อย่างมั่นคงก่อนพิจารณาเข้าลงทุน",
+      "breakdown": true,
+      "breakdown_reason": "Strong downward impulse below EMA200",
+      "news": [],
+      "ai_analysis": "โครงสร้างราคาพังลงต่ำกว่า EMA200 พร้อมแรงส่งขาลงชัดเจน จึงต้องถือเงินสดตามสัญญาณหลบภัย โดยจะกลับตัวเมื่อราคายืนเหนือ EMA200 ได้อย่างมั่นคง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -72,7 +70,7 @@
         "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-09T07:30:49+07:00",
+      "updated_at": "2026-12-10T07:30:49+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -93,23 +91,23 @@
       },
       "score": 20.0,
       "raw_score": 20.0,
-      "price": 779.88,
-      "chg_pct": -1.44,
-      "dist_ema50_pct": -3.34,
-      "dist_ema200_pct": -1.61,
+      "price": 779.31,
+      "chg_pct": -0.07,
+      "dist_ema50_pct": -3.28,
+      "dist_ema200_pct": -1.67,
       "bull_stack": false,
-      "rsi": 41.8,
-      "adx": 23.1,
+      "rsi": 41.6,
+      "adx": 23.4,
       "hv20": 25.8,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
-        "Norfolk Southern Has Paid Dividends Since 1982. Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
-        "Warren Buffett Bought Coca-Cola in 1988 and Never Sold—Here’s What $10,000 Invested Over 25 Years Ago Is Worth Today"
+        "Was JEPI's Calm 2022 Worth About $242,000?",
+        "Michael Platt’s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here’s Why Options Make That Number Misleading.",
+        "Warren Buffett Never Touched His American Express Stock Since 1995—Here’s What $10,000 Invested 25 Years Ago Is Worth Today"
       ],
-      "ai_analysis": "ราคาหลุดต่ำกว่าเส้น EMA200 และโมเมนตัมอ่อนแรง ต้องถือเงินสดรักษาเงินต้นจนกว่าราคาจะสามารถเบรกทะลุกลับขึ้นไปยืนเหนือ EMA200 ได้",
+      "ai_analysis": "ราคาอ่อนตัวต่ำกว่า EMA200 อยู่ 1.7% และโมเมนตัม RSI อ่อนแรง จึงล็อกเงินสดเพื่อรักษาเงินต้น เงื่อนไขกลับตัวคือราคาต้องดีดกลับมายืนเหนือ EMA200 พร้อมสัญญาณ Canary ฟื้นตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -118,7 +116,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-09T07:30:50+07:00",
+      "updated_at": "2026-12-10T07:30:50+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -137,34 +135,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 20.0,
-      "raw_score": 20.0,
-      "price": 649.73,
-      "chg_pct": 0.86,
-      "dist_ema50_pct": -4.65,
-      "dist_ema200_pct": -4.25,
+      "score": 25.0,
+      "raw_score": 29.0,
+      "price": 653.69,
+      "chg_pct": 0.61,
+      "dist_ema50_pct": -3.91,
+      "dist_ema200_pct": -3.64,
       "bull_stack": false,
-      "rsi": 44.5,
-      "adx": 26.5,
-      "hv20": 40.9,
+      "rsi": 45.9,
+      "adx": 25.8,
+      "hv20": 41.0,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -4.3% below EMA200",
+      "breakdown_reason": "Price -3.6% below EMA200",
       "news": [
-        "My Market Outlook For 2027: More Bearish Than Most",
-        "One Dollar Over Wipes Out Your ACA Subsidy: A $2M 70/30 Asset-Location Blueprint",
-        "Why Portfolio Resilience Matters As The AI Trade Evolves"
+        "The Hyperscalers Are Not Nearly As Safe As You Think",
+        "A Dovish Fed Can Still Hike Twice",
+        "Exchange-Traded Funds Mixed as US Equities Fall After Midday"
       ],
-      "ai_analysis": "โครงสร้างราคาพังชัดเจนหลังหลุด EMA200 ถึง 4.3% จำเป็นต้องล็อกเงินสดและรอจนกว่าราคาจะสร้างฐานเพื่อกลับมายืนเหนือแนวต้าน EMA200",
+      "ai_analysis": "ราคาดิ่งต่ำกว่า EMA200 ถึง 3.6% จนโครงสร้างเสียทรง จึงต้องหลบภัยในเงินสดต่อไป จนกว่าจะกลับมายืนเหนือ EMA200 และแรงขายลดลง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
         "trend_strength": 0.0,
-        "momentum_macd": 8.0,
-        "momentum_rsi": 0.0,
+        "momentum_macd": 12.0,
+        "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-09T07:30:52+07:00",
+      "updated_at": "2026-12-10T07:30:52+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -183,34 +181,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 21.0,
-      "raw_score": 21.0,
-      "price": 344.61,
-      "chg_pct": -0.51,
-      "dist_ema50_pct": -4.01,
-      "dist_ema200_pct": -9.73,
+      "score": 25.0,
+      "raw_score": 26.0,
+      "price": 352.71,
+      "chg_pct": 2.35,
+      "dist_ema50_pct": -1.68,
+      "dist_ema200_pct": -7.54,
       "bull_stack": false,
-      "rsi": 47.0,
-      "adx": 30.1,
-      "hv20": 30.3,
+      "rsi": 53.1,
+      "adx": 28.9,
+      "hv20": 30.7,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -9.7% below EMA200",
+      "breakdown_reason": "Price -7.5% below EMA200",
       "news": [
-        "Higher Rates Now, Emergency Cuts Later",
-        "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?",
-        "Gold And Silver Pull Back As The Fed's Next Move Looms"
+        "The Fed Raises Rates: Reconsider The 60/40 Portfolio, But With A Twist",
+        "Gold ETF Flows: November 2026",
+        "The Fed's Coming Debt Trap Is Creating A Golden Buying Opportunity"
       ],
-      "ai_analysis": "แนวโน้มขาลงรุนแรงหลุดต่ำกว่า EMA200 เกือบ 10% สั่งถือเงินสดเคร่งครัดและจะกลับเข้าซื้อเมื่อราคาพลิกกลับมายืนเหนือ EMA200 เท่านั้น",
+      "ai_analysis": "ราคาอยู่ต่ำกว่า EMA200 ถึง 7.5% แม้ RSI จะฟื้นตัวเล็กน้อยแต่โครงสร้างหลักยังพัง จึงต้องถือเงินสดจนกว่าราคาจะทะลุกลับมายืนเหนือ EMA200 ได้",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
         "momentum_macd": 12.0,
-        "momentum_rsi": 5.0,
+        "momentum_rsi": 10.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-09T07:30:53+07:00",
+      "updated_at": "2026-12-10T07:30:53+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -229,34 +227,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 8.0,
-      "raw_score": 8.0,
-      "price": 422.91,
-      "chg_pct": -0.1,
-      "dist_ema50_pct": -14.84,
-      "dist_ema200_pct": -16.32,
+      "score": 12.0,
+      "raw_score": 12.0,
+      "price": 435.76,
+      "chg_pct": 3.04,
+      "dist_ema50_pct": -11.82,
+      "dist_ema200_pct": -13.66,
       "bull_stack": false,
-      "rsi": 39.7,
-      "adx": 30.6,
-      "hv20": 84.9,
+      "rsi": 43.0,
+      "adx": 30.0,
+      "hv20": 85.9,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -16.3% below EMA200",
+      "breakdown_reason": "Price -13.7% below EMA200",
       "news": [
-        "Market Outlook 2027: Forces Shaping The Next Frontier",
-        "Fed, Tech Outlooks Undergird Wall Street Pre-Bell; Asia, Europe Up",
-        "2027 Runs Through The Mag 7 And AI Labs"
+        "The Hyperscalers Are Not Nearly As Safe As You Think",
+        "The Fed Raises Rates: Reconsider The 60/40 Portfolio, But With A Twist",
+        "Semis And AI: This Train Wreck Has Gone Way Too Far"
       ],
-      "ai_analysis": "โครงสร้างขาลงเสียหายหนักจากการหลุด EMA200 ลึกถึง 16.3% ต้องล็อกถือเงินสด 100% จนกว่าจะเกิดการกลับตัวเหนือเส้นค่าเฉลี่ยระยะยาว",
+      "ai_analysis": "แนวโน้มขาลงรุนแรงโดยราคาต่ำกว่า EMA200 ถึง 13.7% และ ADX แข็งแกร่งในทิศทางลง จึงต้องถือเงินสดเต็มพอร์ตจนกว่าโครงสร้างจะฟื้นตัวเหนือ EMA200",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 8.0,
+        "momentum_macd": 12.0,
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-09T07:30:54+07:00",
+      "updated_at": "2026-12-10T07:30:54+07:00",
       "weight": 0.0
     }
   }
