@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-14T00:32:00+00:00",
-  "last_run_ict": "2026-12-14T07:30:50+07:00",
+  "last_run_utc": "2026-12-15T00:31:08+00:00",
+  "last_run_ict": "2026-12-15T07:30:56+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -0.52,
+    "tip_mom_13612_pct": -0.18,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -0.52% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -0.18% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": 0.51,
-      "NQ=F": 0.28
+      "ES=F": 0.34,
+      "NQ=F": 0.37
     },
-    "description": "NORMAL: ES=F +0.51% | NQ=F +0.28% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +0.34% | NQ=F +0.37% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -49,19 +49,19 @@
       },
       "score": 12.0,
       "raw_score": 12.0,
-      "price": 192.16,
-      "chg_pct": 0.22,
-      "dist_ema50_pct": -4.39,
-      "dist_ema200_pct": -3.26,
+      "price": 189.96,
+      "chg_pct": -1.14,
+      "dist_ema50_pct": -5.28,
+      "dist_ema200_pct": -4.32,
       "bull_stack": false,
-      "rsi": 37.1,
-      "adx": 28.0,
-      "hv20": 25.7,
+      "rsi": 34.1,
+      "adx": 29.4,
+      "hv20": 25.9,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -3.3% below EMA200",
+      "breakdown_reason": "Price -4.3% below EMA200",
       "news": [],
-      "ai_analysis": "โครงสร้างราคาพังหลุด EMA200 ถึง 3.3% สัญญาณ Canary สั่งล็อกหลบภัย 100% ต้องรอให้ราคากลับมายืนเหนือ EMA200 เพื่อยืนยันการกลับตัว",
+      "ai_analysis": "โครงสร้างขาลงชัดเจนและสัญญาณ Canary สั่งหลบภัย 100% โดยต้องรอให้ราคากลับมายืนเหนือ EMA200 ได้ก่อนจึงจะพิจารณาเข้าลงทุนใหม่",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -70,7 +70,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-14T07:30:50+07:00",
+      "updated_at": "2026-12-15T07:30:56+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -94,7 +94,7 @@
       "price": 769.57,
       "chg_pct": -0.16,
       "dist_ema50_pct": -4.07,
-      "dist_ema200_pct": -2.83,
+      "dist_ema200_pct": -2.84,
       "bull_stack": false,
       "rsi": 38.6,
       "adx": 25.6,
@@ -103,11 +103,11 @@
       "breakdown": true,
       "breakdown_reason": "Price -2.8% below EMA200",
       "news": [
-        "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates",
-        "What Can Save The S&P 500? The Answer May Surprise You (Technical Analysis)",
-        "URNM Offers An Excellent Risk Reward In The Uranium Industry"
+        "Jim Cramer Has a Blunt Message for Buy-and-Hold Investors: ‘It’s Just Lazy’",
+        "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
+        "Fastenal More Than Tripled Its Regular Dividend. Here’s What $1,000 Invested 10 Years Ago Is Worth Now"
       ],
-      "ai_analysis": "ราคาอยู่ใต้ EMA200 ที่ 2.8% และ RSI ต่ำ สัญญาณสั่งถือเงินสดเพื่อรักษาเงินต้น จนกว่าราคาจะตัดกลับขึ้นเหนือเส้น EMA200",
+      "ai_analysis": "ราคาหลุด EMA200 ร่วมกับแรงกดดันจากความกังวลภาวะเศรษฐกิจถดถอยและสัญญาณ Canary ให้ถือเงินสด ต้องรอราคายืนเหนือ EMA200 เพื่อกลับตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -116,7 +116,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-14T07:30:51+07:00",
+      "updated_at": "2026-12-15T07:30:57+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -137,23 +137,23 @@
       },
       "score": 8.0,
       "raw_score": 8.0,
-      "price": 640.57,
-      "chg_pct": 1.26,
-      "dist_ema50_pct": -5.38,
-      "dist_ema200_pct": -5.46,
+      "price": 631.8,
+      "chg_pct": -1.37,
+      "dist_ema50_pct": -6.43,
+      "dist_ema200_pct": -6.69,
       "bull_stack": false,
-      "rsi": 43.0,
-      "adx": 25.5,
-      "hv20": 41.8,
+      "rsi": 40.7,
+      "adx": 25.0,
+      "hv20": 41.9,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -5.5% below EMA200",
+      "breakdown_reason": "Price -6.7% below EMA200",
       "news": [
-        "This Fed Rate Hike May Be A Policy Mistake",
-        "4 Housing Predictions For 2027",
-        "CoreWeave Stock Risks Record Low Before Nasdaq 100 Removal Despite Jane Street Backing"
+        "Welcome To The Future: Three Themes From 2026 That Might Stick",
+        "The Iran War Has Entered A New Phase, Is Your Portfolio Ready?",
+        "The Crude Stalemate: Why Geopolitics Can't Lift Oil And Why Macro Won't Crash It"
       ],
-      "ai_analysis": "ดัชนีหลุด EMA200 ลงมา 5.5% แสดงถึงแนวโน้มขาลงชัดเจน ต้องถือเงินสดรอกว่าราคาจะฟื้นตัวกลับขึ้นไปยืนเหนือ EMA200 ได้อีกครั้ง",
+      "ai_analysis": "โครงสร้างราคาพังลงต่ำกว่า EMA200 ถึง 6.7% และสัญญาณ Canary สั่งล็อกหลบภัย ต้องรอให้ราคากลับมายืนเหนือ EMA200 ได้อย่างมั่นคง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -162,7 +162,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-14T07:30:53+07:00",
+      "updated_at": "2026-12-15T07:30:58+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -181,33 +181,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 17.0,
-      "raw_score": 17.0,
-      "price": 340.79,
-      "chg_pct": 0.78,
-      "dist_ema50_pct": -4.61,
-      "dist_ema200_pct": -10.47,
+      "score": 12.0,
+      "raw_score": 12.0,
+      "price": 335.36,
+      "chg_pct": -1.59,
+      "dist_ema50_pct": -5.91,
+      "dist_ema200_pct": -11.79,
       "bull_stack": false,
-      "rsi": 45.3,
-      "adx": 27.2,
-      "hv20": 32.6,
+      "rsi": 42.1,
+      "adx": 26.8,
+      "hv20": 32.9,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -10.5% below EMA200",
+      "breakdown_reason": "Price -11.8% below EMA200",
       "news": [
-        "Weekend Commentary: Warsh, Financial Conditions, And A Z.1",
-        "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce"
+        "Week Ahead: Oracle And Micron Test The AI Buildout",
+        "My 3 Boldest Predictions For Dividend Stocks In 2027",
+        "Precious Metals Royalty And Streaming Companies - November 2026 Report"
       ],
-      "ai_analysis": "ราคาทองคำเสียทรงขาขึ้นร้ายแรงหลุด EMA200 ถึง 10.5% ต้องถือเงินสดหลบภัย 100% จนกว่าเทรนด์จะทะลุผ่าน EMA200 ขึ้นมาได้",
+      "ai_analysis": "ราคาปรับตัวลงลึกต่ำกว่า EMA200 ถึง 11.8% และสัญญาณ Canary สั่งถือเงินสด ต้องรอให้ราคาฟื้นตัวกลับมายืนเหนือ EMA200 ได้ก่อน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
         "momentum_macd": 8.0,
-        "momentum_rsi": 5.0,
+        "momentum_rsi": 0.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-14T07:30:54+07:00",
+      "updated_at": "2026-12-15T07:31:00+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -226,32 +227,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 12.0,
-      "raw_score": 12.0,
-      "price": 427.03,
-      "chg_pct": 3.27,
-      "dist_ema50_pct": -12.59,
-      "dist_ema200_pct": -15.1,
+      "score": 8.0,
+      "raw_score": 8.0,
+      "price": 414.88,
+      "chg_pct": -2.85,
+      "dist_ema50_pct": -14.57,
+      "dist_ema200_pct": -17.38,
       "bull_stack": false,
-      "rsi": 42.5,
-      "adx": 29.3,
-      "hv20": 86.5,
+      "rsi": 40.3,
+      "adx": 28.7,
+      "hv20": 86.4,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -15.1% below EMA200",
+      "breakdown_reason": "Price -17.4% below EMA200",
       "news": [
-        "The Neocloud Panic Has Chips Oversold"
+        "2027 Tech Sector Outlook: This Is The Time To Buy AI",
+        "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
+        "Week Ahead: Oracle And Micron Test The AI Buildout"
       ],
-      "ai_analysis": "กลุ่มชิปตกอยู่ในเทรนด์ขาลงหนัก หลุด EMA200 ถึง 15.1% สั่งถือเงินสดเด็ดขาด เงื่อนไขกลับตัวคือต้องรอราคายืนเหนือ EMA200 เท่านั้น",
+      "ai_analysis": "แนวโน้มขาลงรุนแรงโดยราคาต่ำกว่า EMA200 ถึง 17.4% และสัญญาณ Canary สั่งหลบภัย ต้องรอราคากลับมายืนเหนือ EMA200 เพื่อยืนยันการกลับตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 12.0,
+        "momentum_macd": 8.0,
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-14T07:30:55+07:00",
+      "updated_at": "2026-12-15T07:31:01+07:00",
       "weight": 0.0
     }
   }
