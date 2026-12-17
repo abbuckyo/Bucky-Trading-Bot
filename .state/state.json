@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-16T00:30:59+00:00",
-  "last_run_ict": "2026-12-16T07:30:43+07:00",
+  "last_run_utc": "2026-12-17T00:31:05+00:00",
+  "last_run_ict": "2026-12-17T07:30:49+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -0.08,
+    "tip_mom_13612_pct": -0.11,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -0.08% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -0.11% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": -0.78,
-      "NQ=F": -0.39
+      "ES=F": 1.99,
+      "NQ=F": 3.02
     },
-    "description": "NORMAL: ES=F -0.78% | NQ=F -0.39% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +1.99% | NQ=F +3.02% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -49,19 +49,21 @@
       },
       "score": 12.0,
       "raw_score": 12.0,
-      "price": 186.8,
-      "chg_pct": -1.66,
-      "dist_ema50_pct": -6.6,
-      "dist_ema200_pct": -5.86,
+      "price": 188.06,
+      "chg_pct": 0.67,
+      "dist_ema50_pct": -5.28,
+      "dist_ema200_pct": -4.67,
       "bull_stack": false,
-      "rsi": 30.3,
-      "adx": 31.1,
-      "hv20": 25.8,
+      "rsi": 34.7,
+      "adx": 32.8,
+      "hv20": 25.6,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -5.9% below EMA200",
-      "news": [],
-      "ai_analysis": "ราคาร่วงต่ำกว่า EMA200 ถึง 5.9% พร้อมแรงขายชัดเจนและสัญญาณ Canary สั่งหลบภัย 100% ต้องรอราคาฟื้นตัวยืนเหนือ EMA200 ให้ได้ก่อนจึงจะพิจารณาเข้าลงทุนอีกครั้ง",
+      "breakdown_reason": "Price -4.7% below EMA200",
+      "news": [
+        "VNM: The Macro, Valuation And Technicals All Coalesce To Support A Buy (Rating Upgrade)"
+      ],
+      "ai_analysis": "สัญญาณหลบภัยทำงานเต็มรูปแบบและราคาหลุดใต้ EMA200 ถึง 4.7% พร้อมแรงขายชัดเจน ต้องรอให้ยืนเหนือ EMA200 และ Canary ปลดล็อกก่อนจึงจะกลับเข้าลงทุน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -70,7 +72,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-16T07:30:45+07:00",
+      "updated_at": "2026-12-17T07:30:50+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,23 +93,23 @@
       },
       "score": 12.0,
       "raw_score": 12.0,
-      "price": 764.42,
-      "chg_pct": -0.67,
-      "dist_ema50_pct": -4.54,
-      "dist_ema200_pct": -3.45,
+      "price": 751.85,
+      "chg_pct": -1.64,
+      "dist_ema50_pct": -5.88,
+      "dist_ema200_pct": -4.99,
       "bull_stack": false,
-      "rsi": 36.8,
-      "adx": 26.6,
-      "hv20": 25.5,
+      "rsi": 32.6,
+      "adx": 28.0,
+      "hv20": 25.1,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -3.5% below EMA200",
+      "breakdown_reason": "Price -5.0% below EMA200",
       "news": [
-        "The WSJ Found a 55-Year-Old With 80% in Stocks. At 55 You Can Ride Out an AI Crash. At 63 You Can’t",
-        "FINRA Margin Debt Update: The Leverage Downtrend I Warned You About Is Here",
-        "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street’s AI Obsession to Thank."
+        "If a Bear Market Comes, These Telecom Dividend Stocks Are the Safe Place to Be",
+        "Health Care Made 6 Of Every 10 New Jobs. Is The Job Market Weaker Than It Looks?",
+        "Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?"
       ],
-      "ai_analysis": "โครงสร้างราคาพังหลุด EMA200 ลงมา 3.5% ท่ามกลางแรงกดดันจากการลดมาร์จิ้นและสัญญาณ Canary ล็อกเงินสด 100% ต้องกลับมายืนเหนือ EMA200 เพื่อยืนยันการกลับตัว",
+      "ai_analysis": "โครงสร้างขาขึ้นพังจากราคาที่ต่ำกว่า EMA200 ราว 5.0% และ RSI อ่อนแรงที่ 32.6 ควรถือเงินสดรอจนกว่าราคาจะกลับมายืนเหนือ EMA200 ได้อย่างมั่นคง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 12.0,
@@ -116,7 +118,7 @@
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-16T07:30:46+07:00",
+      "updated_at": "2026-12-17T07:30:52+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -135,34 +137,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 0.0,
-      "raw_score": 0.0,
-      "price": 626.53,
-      "chg_pct": -0.83,
-      "dist_ema50_pct": -6.94,
-      "dist_ema200_pct": -7.4,
+      "score": 4.0,
+      "raw_score": 4.0,
+      "price": 638.94,
+      "chg_pct": 1.98,
+      "dist_ema50_pct": -4.91,
+      "dist_ema200_pct": -5.51,
       "bull_stack": false,
-      "rsi": 39.3,
-      "adx": 24.8,
-      "hv20": 41.0,
+      "rsi": 44.1,
+      "adx": 24.4,
+      "hv20": 41.7,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -7.4% below EMA200",
+      "breakdown_reason": "Price -5.5% below EMA200",
       "news": [
-        "FINRA Margin Debt Update: The Leverage Downtrend I Warned You About Is Here",
-        "Treasury Bond Diversification In This High Risk Environment",
-        "Longest Negative Market Signal Since 2018:  How The Fed Will Unlock The Next Big Breakout"
+        "Wall Street Analysts Are Bullish, Their Own Investors Disagree",
+        "The U.S. Stock Market Is A Bet On Eternally Extreme Deficits",
+        "Markets On Thin Ice After A Hawkish PPI Print"
       ],
-      "ai_analysis": "คะแนนร่วงต่ำสุดที่ 0.0 และราคาหลุด EMA200 ลึกถึง 7.4% จึงต้องถือเงินสด 100% ตามระบบ จนกว่าราคาจะทะลุกลับขึ้นไปยืนเหนือ EMA200 ได้สำเร็จ",
+      "ai_analysis": "คะแนนโมเมนตัมต่ำมากที่ 4.0 และราคาหลุดใต้ EMA200 ถึง 5.5% ภายใต้สัญญาณหลบภัย ต้องรอให้ราคาฟื้นตัวกลับไปยืนเหนือ EMA200 เพื่อยืนยันการกลับตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 0.0,
+        "momentum_macd": 4.0,
         "momentum_rsi": 0.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-16T07:30:48+07:00",
+      "updated_at": "2026-12-17T07:30:53+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -181,34 +183,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 17.0,
-      "raw_score": 17.0,
-      "price": 339.13,
-      "chg_pct": 1.12,
-      "dist_ema50_pct": -4.67,
-      "dist_ema200_pct": -10.7,
+      "score": 12.0,
+      "raw_score": 12.0,
+      "price": 335.09,
+      "chg_pct": -1.19,
+      "dist_ema50_pct": -5.59,
+      "dist_ema200_pct": -11.67,
       "bull_stack": false,
-      "rsi": 45.0,
-      "adx": 26.0,
-      "hv20": 33.3,
+      "rsi": 42.6,
+      "adx": 25.9,
+      "hv20": 33.5,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -10.7% below EMA200",
+      "breakdown_reason": "Price -11.7% below EMA200",
       "news": [
-        "“I Don’t Trust U.S. Fiat Currency, And Neither Should Anyone Else,” Says Texas Comptroller Don Huffines As The State Buys Nearly $500 Millio",
-        "China Gold Market Update: Strong Wholesale Demand In November",
-        "Reported Earlier, 'RBA Sold Nearly Half of Gold Holdings, First Sale Since 1997' - Bloomberg"
+        "Dump Bitcoin While You Still Can",
+        "My Ultimate 7%-Yielding Dividend Snowball Portfolio For 2027",
+        "Different Bubble, Same Results"
       ],
-      "ai_analysis": "แม้มีแรงซื้อทองคำจากจีนและเท็กซัส แต่ราคาดิ่งต่ำกว่า EMA200 ถึง 10.7% และติดสัญญาณ Canary จึงต้องหลบภัย 100% รอราคาฟื้นทะลุ EMA200 ก่อน",
+      "ai_analysis": "ราคาดิ่งลงต่ำกว่า EMA200 ถึง 11.7% สะท้อนแรงขายต่อเนื่องและสัญญาณหลบภัยยังล็อกพอร์ต ต้องรอให้ราคาสร้างฐานและกลับมายืนเหนือ EMA200 ให้ได้ก่อน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
         "momentum_macd": 8.0,
-        "momentum_rsi": 5.0,
+        "momentum_rsi": 0.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-16T07:30:49+07:00",
+      "updated_at": "2026-12-17T07:30:54+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -227,34 +229,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 8.0,
-      "raw_score": 8.0,
-      "price": 409.58,
-      "chg_pct": -1.28,
-      "dist_ema50_pct": -15.14,
-      "dist_ema200_pct": -18.28,
+      "score": 17.0,
+      "raw_score": 17.0,
+      "price": 432.29,
+      "chg_pct": 5.54,
+      "dist_ema50_pct": -10.07,
+      "dist_ema200_pct": -13.63,
       "bull_stack": false,
-      "rsi": 39.3,
-      "adx": 28.3,
-      "hv20": 84.9,
+      "rsi": 45.4,
+      "adx": 27.3,
+      "hv20": 87.5,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -18.3% below EMA200",
+      "breakdown_reason": "Price -13.6% below EMA200",
       "news": [
-        "Stranded GPUs, Unfunded Buildouts: Oracle Shows AI's Scariest Risks Fading",
-        "SanDisk Stock Has Plunged 71% From Its 2026 High — Why JPMorgan Warns NAND Will 'Crack First'",
-        "2027 Tech Sector Outlook: This Is The Time To Buy AI"
+        "Checking the pulse of semiconductor ETF performances",
+        "BofA Says Chip Stocks Could Fall Another 10% to 15%",
+        "The AI Bottom Is In, The Market Doesn't Know It Yet"
       ],
-      "ai_analysis": "หุ้นชิปปรับฐานรุนแรงหลุด EMA200 ลึกถึง 18.3% พร้อมความกังวลในกลุ่มหน่วยความจำ ระบบจึงสั่งถือเงินสด 100% จนกว่าราคาจะกลับมายืนเหนือ EMA200 ได้อย่างมั่นคง",
+      "ai_analysis": "กลุ่มชิปโครงสร้างพังหนักโดยราคาต่ำกว่า EMA200 ถึง 13.6% ท่ามกลางแรงกดดันขาลง ต้องรอให้ราคาฟื้นตัวกลับมายืนเหนือ EMA200 และสัญญาณ Canary เปลี่ยนเป็นบวก",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 8.0,
-        "momentum_rsi": 0.0,
+        "momentum_macd": 12.0,
+        "momentum_rsi": 5.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-16T07:30:50+07:00",
+      "updated_at": "2026-12-17T07:30:56+07:00",
       "weight": 0.0
     }
   }
