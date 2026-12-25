@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-24T00:31:04+00:00",
-  "last_run_ict": "2026-12-24T07:30:53+07:00",
+  "last_run_utc": "2026-12-25T00:31:04+00:00",
+  "last_run_ict": "2026-12-25T07:30:45+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -0.91,
+    "tip_mom_13612_pct": -0.96,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -0.91% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -0.96% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": 0.89,
-      "NQ=F": 1.22
+      "ES=F": 0.71,
+      "NQ=F": 0.46
     },
-    "description": "NORMAL: ES=F +0.89% | NQ=F +1.22% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +0.71% | NQ=F +0.46% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -47,32 +47,30 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 53.0,
-      "raw_score": 53.0,
-      "price": 198.31,
-      "chg_pct": 0.54,
-      "dist_ema50_pct": 0.05,
-      "dist_ema200_pct": 0.55,
+      "score": 67.0,
+      "raw_score": 67.0,
+      "price": 199.88,
+      "chg_pct": 0.79,
+      "dist_ema50_pct": 0.84,
+      "dist_ema200_pct": 1.33,
       "bull_stack": false,
-      "rsi": 54.7,
-      "adx": 27.8,
-      "hv20": 19.4,
+      "rsi": 57.3,
+      "adx": 24.8,
+      "hv20": 19.6,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
-      "news": [
-        "You Bought VT to Own Thousands of Stocks Worldwide. On $500,000, $110,634 Sits in Just 10 Companies"
-      ],
-      "ai_analysis": "ราคาทรงตัวเหนือ EMA200 เล็กน้อยและมีโมเมนตัมปานกลาง แต่สัญญาณ Canary สั่งถือเงินสด ต้องรอสัญญาณ Risk-On จาก TIP กลับมาก่อนจึงจะเข้าลงทุน",
+      "news": [],
+      "ai_analysis": "ราคาเหนือ EMA200 เล็กน้อยและโมเมนตัมยังประคองตัวได้ แต่ระบบสั่งถือเงินสดตามสัญญาณ Canary โดยต้องรอสัญญาณมหภาคคลี่คลายและราคายืนเหนือ EMA200 อย่างแข็งแกร่งจึงจะกลับเข้าลงทุน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 27.0,
-        "trend_strength": 0.0,
+        "trend_strength": 9.0,
         "momentum_macd": 12.0,
-        "momentum_rsi": 10.0,
+        "momentum_rsi": 15.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-24T07:30:54+07:00",
+      "updated_at": "2026-12-25T07:30:46+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,34 +89,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 53.0,
-      "raw_score": 53.0,
-      "price": 788.77,
-      "chg_pct": 1.87,
-      "dist_ema50_pct": -0.86,
-      "dist_ema200_pct": -0.25,
+      "score": 47.0,
+      "raw_score": 47.0,
+      "price": 792.88,
+      "chg_pct": 0.52,
+      "dist_ema50_pct": -0.33,
+      "dist_ema200_pct": 0.27,
       "bull_stack": false,
-      "rsi": 51.8,
-      "adx": 26.5,
-      "hv20": 26.8,
+      "rsi": 53.3,
+      "adx": 24.8,
+      "hv20": 25.0,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "KB Home Stock Is Back at 2023 Prices After Earnings. Is It Time to Buy the Dip?",
-        "Time To Find The Needle",
-        "This Paint Company Turned a $1,000 Investment Into More Than $21,000 in 20 Years"
+        "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
+        "When Do I Have to Start Taking IRA Withdrawals?",
+        "Cliff Cornell and the Truth About Zoomer Wealth"
       ],
-      "ai_analysis": "ราคาแกว่งตัวใต้ EMA200 เล็กน้อยและสัญญาณ Canary สั่งหลบภัย เงื่อนไขกลับตัวคือต้องยืนเหนือ EMA200 ให้มั่นคงพร้อมสัญญาณ TIP กลับมาเป็นบวก",
+      "ai_analysis": "ราคาปริ่มเส้น EMA200 และแรงส่งอ่อนตัวลง ประกอบกับสัญญาณ Canary สั่งหลบภัย จึงต้องรอให้ราคายืนเหนือ EMA200 ชัดเจนและสัญญาณมหภาคฟื้นตัวก่อนกลับเข้าลงทุน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 16.0,
-        "trend_strength": 15.0,
+        "trend_strength": 9.0,
         "momentum_macd": 12.0,
         "momentum_rsi": 10.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-24T07:30:55+07:00",
+      "updated_at": "2026-12-25T07:30:47+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -137,34 +135,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 61.0,
-      "raw_score": 61.0,
-      "price": 677.26,
-      "chg_pct": -0.11,
-      "dist_ema50_pct": 0.88,
-      "dist_ema200_pct": 0.33,
+      "score": 58.0,
+      "raw_score": 58.0,
+      "price": 680.84,
+      "chg_pct": 0.53,
+      "dist_ema50_pct": 1.37,
+      "dist_ema200_pct": 0.86,
       "bull_stack": false,
-      "rsi": 56.2,
-      "adx": 20.6,
-      "hv20": 29.8,
+      "rsi": 56.9,
+      "adx": 19.4,
+      "hv20": 29.2,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "Time To Find The Needle",
-        "2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off",
-        "Exchange-Traded Funds Higher as US Equities Rise After Midday"
+        "Global Leading Indicators, November 2026 - Downturn Underway",
+        "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
+        "5 Eerie Similarities Between 2007 And 2026"
       ],
-      "ai_analysis": "ดัชนีประคองตัวเหนือ EMA200 ได้แต่แรงส่ง ADX ยังต่ำและติดล็อก Canary ต้องรอสัญญาณ TIP ปลดล็อกและ ADX เร่งตัวขึ้นจึงจะน่าสนใจ",
+      "ai_analysis": "แนวโน้มยังขาดความแข็งแกร่งโดย ADX ต่ำกว่า 20 และติดสัญญาณ Canary สั่งถือเงินสด ต้องรอให้ ADX เร่งตัวขึ้นพร้อมสัญญาณมหภาคเป็นบวกจึงจะกลับตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 21.0,
-        "trend_strength": 9.0,
-        "momentum_macd": 12.0,
+        "trend_strength": 3.0,
+        "momentum_macd": 15.0,
         "momentum_rsi": 15.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-24T07:30:56+07:00",
+      "updated_at": "2026-12-25T07:30:49+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -183,34 +181,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 16.0,
-      "raw_score": 16.0,
-      "price": 331.31,
-      "chg_pct": 0.01,
-      "dist_ema50_pct": -5.83,
-      "dist_ema200_pct": -12.25,
+      "score": 24.0,
+      "raw_score": 24.0,
+      "price": 332.44,
+      "chg_pct": 0.34,
+      "dist_ema50_pct": -5.07,
+      "dist_ema200_pct": -11.74,
       "bull_stack": false,
-      "rsi": 40.9,
-      "adx": 24.3,
-      "hv20": 26.5,
+      "rsi": 42.5,
+      "adx": 23.9,
+      "hv20": 25.2,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -12.3% below EMA200",
+      "breakdown_reason": "Price -11.7% below EMA200",
       "news": [
-        "His Late Mother Paid About $7,679 for 30 Gold Krugerrands in 2001. Her 61-Year-Old Son Found Them in Her Sewing Box Worth $109,730, and the ",
-        "Gold Fields: My New Position Ahead Of Gold's Next Bull Run",
-        "She Bought $100,000 of Agnico Eagle Gold Stock in 2016 at Age 60. Now 70, the Shares Are Worth About $620,900 and Her Dividend Checks Are Fi"
+        "IAUI: A 15% Yield That May Leave Investors No Richer",
+        "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them",
+        "Robert Kiyosaki Told CNN in February 2009 to Look at ‘Buying Gold if You Have a Lot of Money.’ $100,000 in Gold the Next Day Grew to About $"
       ],
-      "ai_analysis": "โครงสร้างราคาพังชัดเจนโดยอยู่ต่ำกว่า EMA200 ถึง 12.3% และ RSI อ่อนแรง ต้องรอให้ราคากลับมายืนเหนือ EMA200 ได้ก่อนจึงจะเปลี่ยนเป็นขาขึ้น",
+      "ai_analysis": "โครงสร้างราคาพังชัดเจนโดยอยู่ต่ำกว่า EMA200 ถึง 11.7% และ RSI อ่อนแรง ต้องรอให้ราคาฟื้นตัวกลับมายืนเหนือ EMA200 ได้ก่อนจึงจะพิจารณาเปลี่ยนแนวโน้ม",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 8.0,
+        "momentum_macd": 12.0,
         "momentum_rsi": 0.0,
-        "volatility": 8.0
+        "volatility": 12.0
       },
-      "updated_at": "2026-12-24T07:30:57+07:00",
+      "updated_at": "2026-12-25T07:30:50+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -229,34 +227,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 17.0,
-      "raw_score": 17.0,
-      "price": 451.68,
-      "chg_pct": -3.06,
-      "dist_ema50_pct": -5.31,
-      "dist_ema200_pct": -9.27,
+      "score": 20.0,
+      "raw_score": 20.0,
+      "price": 448.65,
+      "chg_pct": -0.67,
+      "dist_ema50_pct": -5.48,
+      "dist_ema200_pct": -9.69,
       "bull_stack": false,
-      "rsi": 49.5,
-      "adx": 21.9,
-      "hv20": 65.6,
+      "rsi": 48.9,
+      "adx": 18.9,
+      "hv20": 61.2,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -9.3% below EMA200",
+      "breakdown_reason": "Price -9.7% below EMA200",
       "news": [
-        "I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks",
-        "Here's How Low The AI Trade Could Go",
-        "2 Chip Stocks To Ride AI's Storm"
+        "A Geopolitical Year Ahead",
+        "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
+        "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)"
       ],
-      "ai_analysis": "โครงสร้างขาลงชัดเจนจากราคาที่ต่ำกว่า EMA200 ถึง 9.3% แม้ RSI เริ่มฟื้นตัว ต้องรอให้ราคาทะลุกลับมายืนเหนือ EMA200 ให้ได้ก่อน",
+      "ai_analysis": "โครงสร้างราคาเสียหายหนักและต่ำกว่า EMA200 เกือบ 10% แม้ได้แรงหนุนจากข่าวขยายเวลาพักรบการค้าจีน แต่ต้องรอราคาทะลุยืนเหนือ EMA200 ให้ได้ก่อนจึงจะกลับตัว",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
-        "trend_strength": 0.0,
+        "trend_strength": 3.0,
         "momentum_macd": 8.0,
         "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-24T07:30:58+07:00",
+      "updated_at": "2026-12-25T07:30:51+07:00",
       "weight": 0.0
     }
   }
