@@ -1,0 +1,88 @@
+name: AlphaShield Telemetry Refresh
+
+on:
+  workflow_run:
+    workflows: ["AlphaShield Live Runner"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telemetry-update
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Bangkok
+  PYTHON_VERSION: "3.11"
+
+jobs:
+  refresh-telemetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -U pip
+          pip install -r requirements.txt
+          pip install --upgrade yfinance curl_cffi scipy statsmodels tabulate fastparquet
+
+      # Do NOT cache research/single_stock_engine/cache/ across runs so fresh OHLC data is always fetched.
+      - name: Regenerate telemetry
+        env:
+          PYTHONPATH: .
+          PYTHONUNBUFFERED: "1"
+        run: python -m research.blend_sleeve
+
+      - name: Validate docs/telemetry.json
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import date, datetime
+          from pathlib import Path
+
+          p = Path("docs/telemetry.json")
+          assert p.exists(), "docs/telemetry.json does not exist"
+
+          data = json.loads(p.read_text(encoding="utf-8"))
+          assert isinstance(data, dict), "docs/telemetry.json must be a JSON object"
+
+          status = data.get("status")
+          assert status in {"ACTIVE", "WATCH", "REVIEW"}, f"Invalid status: {status!r}"
+
+          k = data.get("k")
+          assert isinstance(k, (int, float)) and not isinstance(k, bool), f"Invalid k type: {type(k).__name__}"
+          assert 0.0 <= float(k) <= 1.0, f"k out of range [0.0, 1.0]: {k}"
+
+          ts_raw = data.get("timestamp")
+          assert isinstance(ts_raw, str) and ts_raw, f"Missing or invalid timestamp: {ts_raw!r}"
+          ts_dt = datetime.fromisoformat(ts_raw.replace("Z", "+00:00"))
+          cutoff = date(2026, 10, 23)
+          assert ts_dt.date() > cutoff, f"Stale telemetry timestamp: {ts_raw} (must be > {cutoff.isoformat()})"
+
+          print(f"Validated docs/telemetry.json: status={status}, k={float(k):.4f}, timestamp={ts_raw}")
+          PY
+
+      - name: Commit and push docs/telemetry.json
+        run: |
+          git config user.name  "alphashield-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/telemetry.json
+          if git diff --cached --quiet; then
+            echo "No changes to docs/telemetry.json; skipping commit."
+            exit 0
+          fi
+          git commit -m "telemetry: $(TZ=Asia/Bangkok date +%F) [skip ci]"
+          git pull --rebase origin main
+          git push origin main
