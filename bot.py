@@ -106,16 +106,20 @@ class CFG:
 
     # AI Explainer (Static fallback if dynamic discovery fails)
     MODEL_FALLBACK_LIST = [
+        "gemini-flash-latest",
+        "gemini-flash-lite-latest",
+        "gemini-4-helium",
         "gemini-4-hydrogen",
         "gemini-3.8-flash",
         "gemini-3.5-flash-lite",
-        "gemini-3.6-flash",
     ]
     MODEL_THINKING_LEVEL = {
+        "gemini-flash-latest": "low",
+        "gemini-flash-lite-latest": "minimal",
+        "gemini-4-helium": "low",
         "gemini-4-hydrogen": "low",
         "gemini-3.8-flash": "low",
         "gemini-3.5-flash-lite": "minimal",
-        "gemini-3.6-flash": "minimal",
     }
     AI_TEMPERATURE = 0.0
     AI_MAX_OUTPUT_TOKENS = 4096
@@ -1224,19 +1228,25 @@ _MODEL_CASCADE_CACHE = None
 
 
 def _get_adaptive_model_cascade(client, use_cache: bool = True) -> List[str]:
-    """Query Google API once per run, rank free-tier models (hydrogen > flash > flash-lite), and cache."""
+    """Query Google API once per run, prioritize -latest aliases, rank fast tiers, and cache."""
     global _MODEL_CASCADE_CACHE
     if use_cache and _MODEL_CASCADE_CACHE is not None:
         return _MODEL_CASCADE_CACHE
 
+    override_raw = os.environ.get("GEMINI_MODEL_OVERRIDE", "")
+    override_models = [m.strip() for m in override_raw.split(",") if m.strip()]
+
     excluded_substrings = (
-        "pro", "carbon", "argon", "neon", "tts",
+        "pro", "titanium", "carbon", "argon", "neon", "tts",
         "image", "live", "embedding", "audio", "veo",
         "preview", "exp", "2.0", "2.5", "3.7",
     )
     version_pattern = re.compile(r"gemini-(\d+(?:\.\d+)?)", re.IGNORECASE)
+    latest_aliases = ("gemini-flash-latest", "gemini-flash-lite-latest")
 
     try:
+        available_latest = []
+        helium_models = []
         hydrogen_models = []
         flash_models = []
         flash_lite_models = []
@@ -1248,36 +1258,48 @@ def _get_adaptive_model_cascade(client, use_cache: bool = True) -> List[str]:
 
             name = m.name.replace("models/", "")
             low_name = name.lower()
+
+            if low_name in latest_aliases:
+                available_latest.append(name)
+                continue
+
             if any(ex in low_name for ex in excluded_substrings):
                 continue
 
             ver_match = version_pattern.search(low_name)
             version = float(ver_match.group(1)) if ver_match else 0.0
 
-            if "hydrogen" in low_name:
+            if "helium" in low_name:
+                helium_models.append((version, name))
+            elif "hydrogen" in low_name:
                 hydrogen_models.append((version, name))
             elif "flash-lite" in low_name:
                 flash_lite_models.append((version, name))
             elif "flash" in low_name and version >= 3.6:
                 flash_models.append((version, name))
 
+        tier1_latest = [alias for alias in latest_aliases if alias in {n.lower() for n in available_latest}]
+        helium_models.sort(key=lambda x: x[0], reverse=True)
         hydrogen_models.sort(key=lambda x: x[0], reverse=True)
         flash_models.sort(key=lambda x: x[0], reverse=True)
         flash_lite_models.sort(key=lambda x: x[0], reverse=True)
 
         ranked = (
-            [name for _, name in hydrogen_models]
+            override_models
+            + tier1_latest
+            + [name for _, name in helium_models]
+            + [name for _, name in hydrogen_models]
             + [name for _, name in flash_models]
             + [name for _, name in flash_lite_models]
             + list(CFG.MODEL_FALLBACK_LIST)
         )
-        result = list(dict.fromkeys(ranked))[:5]
+        result = list(dict.fromkeys(ranked))[:6]
         if use_cache:
             _MODEL_CASCADE_CACHE = result
         return result
     except Exception as exc:
         LOG.warning("Adaptive model discovery failed (%s) -> using fallback list", exc)
-        result = list(CFG.MODEL_FALLBACK_LIST)[:5]
+        result = list(dict.fromkeys(override_models + list(CFG.MODEL_FALLBACK_LIST)))[:6]
         if use_cache:
             _MODEL_CASCADE_CACHE = result
         return result
