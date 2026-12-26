@@ -1,7 +1,7 @@
 {
   "status": "WATCH",
   "k": 0.5,
-  "timestamp": "2026-10-23T23:18:33Z",
+  "timestamp": "2026-12-26T07:18:31Z",
   "signal_health": {
     "status": "WATCH",
     "k": 0.5,
@@ -9,9 +9,9 @@
     "k_dd": 1.0,
     "n_warnings": 2,
     "s_sr": 2,
-    "sharpe_60d": -1.5065,
-    "sharpe_120d": -0.2111,
-    "current_drawdown": -0.0519,
+    "sharpe_60d": 0.2399,
+    "sharpe_120d": -1.4459,
+    "current_drawdown": -0.0486,
     "max_drawdown": -0.1006,
     "drawdown_breach": false
   }
