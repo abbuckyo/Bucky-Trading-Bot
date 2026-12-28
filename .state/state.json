@@ -1,7 +1,7 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-25T00:31:04+00:00",
-  "last_run_ict": "2026-12-25T07:30:45+07:00",
+  "last_run_utc": "2026-12-28T00:31:37+00:00",
+  "last_run_ict": "2026-12-28T07:30:49+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
@@ -14,10 +14,10 @@
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": 0.71,
-      "NQ=F": 0.46
+      "ES=F": 0.35,
+      "NQ=F": -0.11
     },
-    "description": "NORMAL: ES=F +0.71% | NQ=F +0.46% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F +0.35% | NQ=F -0.11% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -61,7 +61,7 @@
       "breakdown": false,
       "breakdown_reason": "",
       "news": [],
-      "ai_analysis": "ราคาเหนือ EMA200 เล็กน้อยและโมเมนตัมยังประคองตัวได้ แต่ระบบสั่งถือเงินสดตามสัญญาณ Canary โดยต้องรอสัญญาณมหภาคคลี่คลายและราคายืนเหนือ EMA200 อย่างแข็งแกร่งจึงจะกลับเข้าลงทุน",
+      "ai_analysis": "ดัชนีอยู่เหนือเส้น EMA200 พร้อมแรงส่งระยะกลาง แต่นโยบาย Canary สั่งล็อกหลบภัย 100% ต้องรอสัญญาณกลับตัวเชิงมหภาค",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 27.0,
@@ -70,7 +70,7 @@
         "momentum_rsi": 15.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-25T07:30:46+07:00",
+      "updated_at": "2026-12-28T07:30:49+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -89,34 +89,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 47.0,
-      "raw_score": 47.0,
-      "price": 792.88,
-      "chg_pct": 0.52,
-      "dist_ema50_pct": -0.33,
-      "dist_ema200_pct": 0.27,
+      "score": 63.0,
+      "raw_score": 63.0,
+      "price": 799.88,
+      "chg_pct": 0.88,
+      "dist_ema50_pct": 0.53,
+      "dist_ema200_pct": 1.14,
       "bull_stack": false,
-      "rsi": 53.3,
-      "adx": 24.8,
-      "hv20": 25.0,
+      "rsi": 55.9,
+      "adx": 23.8,
+      "hv20": 24.6,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "Halliburton Stock Is Up 7 Days in a Row and Still 29% Off Its High. Buy the Dip?",
-        "When Do I Have to Start Taking IRA Withdrawals?",
-        "Cliff Cornell and the Truth About Zoomer Wealth"
+        "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+        "Jim Cramer Says Reinvesting Dividends Is Where ‘Some Big Money Can Be Made’",
+        "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%"
       ],
-      "ai_analysis": "ราคาปริ่มเส้น EMA200 และแรงส่งอ่อนตัวลง ประกอบกับสัญญาณ Canary สั่งหลบภัย จึงต้องรอให้ราคายืนเหนือ EMA200 ชัดเจนและสัญญาณมหภาคฟื้นตัวก่อนกลับเข้าลงทุน",
+      "ai_analysis": "ราคาอยู่เหนือเส้น EMA200 แต่ระบบป้องกันความเสี่ยงสั่งถือเงินสด รอเงื่อนไขตลาดเปลี่ยนทิศทางอย่างชัดเจน",
       "data_source": "yahoo_v8",
       "components": {
-        "trend_structure": 16.0,
+        "trend_structure": 27.0,
         "trend_strength": 9.0,
         "momentum_macd": 12.0,
-        "momentum_rsi": 10.0,
+        "momentum_rsi": 15.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-25T07:30:47+07:00",
+      "updated_at": "2026-12-28T07:30:51+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -149,11 +149,11 @@
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "Global Leading Indicators, November 2026 - Downturn Underway",
-        "New Home Sales Are Flashing A Recession Warning: What It Means For The S&P 500",
-        "5 Eerie Similarities Between 2007 And 2026"
+        "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%",
+        "The Santa Rally Reclaims The 200-Day",
+        "A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022"
       ],
-      "ai_analysis": "แนวโน้มยังขาดความแข็งแกร่งโดย ADX ต่ำกว่า 20 และติดสัญญาณ Canary สั่งถือเงินสด ต้องรอให้ ADX เร่งตัวขึ้นพร้อมสัญญาณมหภาคเป็นบวกจึงจะกลับตัว",
+      "ai_analysis": "โครงสร้างราคายังยืนเหนือเส้น EMA200 ได้เล็กน้อย แต่ติดคำสั่งล็อกหลบภัย 100% จากสัญญาณความเสี่ยงระบบ",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 21.0,
@@ -162,7 +162,7 @@
         "momentum_rsi": 15.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-25T07:30:49+07:00",
+      "updated_at": "2026-12-28T07:30:52+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -195,11 +195,11 @@
       "breakdown": true,
       "breakdown_reason": "Price -11.7% below EMA200",
       "news": [
-        "IAUI: A 15% Yield That May Leave Investors No Richer",
-        "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them",
-        "Robert Kiyosaki Told CNN in February 2009 to Look at ‘Buying Gold if You Have a Lot of Money.’ $100,000 in Gold the Next Day Grew to About $"
+        "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box",
+        "Weekend Commentary: Just The Facts For Now",
+        "A 55-Year-Old Put $100,000 Into Royal Gold at the End of 2016. Now 65, His Shares Are Worth About $404,700, and a Dividend Raised Every Year"
       ],
-      "ai_analysis": "โครงสร้างราคาพังชัดเจนโดยอยู่ต่ำกว่า EMA200 ถึง 11.7% และ RSI อ่อนแรง ต้องรอให้ราคาฟื้นตัวกลับมายืนเหนือ EMA200 ได้ก่อนจึงจะพิจารณาเปลี่ยนแนวโน้ม",
+      "ai_analysis": "โครงสร้างราคาพังต่ำกว่าเส้น EMA200 อย่างชัดเจนและติดคำสั่งหลบภัย ห้ามเข้าซื้อจนกว่าราคาจะกลับมายืนเหนือเส้นค่าเฉลี่ย",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -208,7 +208,7 @@
         "momentum_rsi": 0.0,
         "volatility": 12.0
       },
-      "updated_at": "2026-12-25T07:30:50+07:00",
+      "updated_at": "2026-12-28T07:30:53+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -241,11 +241,11 @@
       "breakdown": true,
       "breakdown_reason": "Price -9.7% below EMA200",
       "news": [
-        "A Geopolitical Year Ahead",
-        "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
-        "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)"
+        "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+        "My 2027 Outlook: A Major Market Pivot Is Coming",
+        "Memory Will Lead AI In 2027: 2 Strong Picks To Ride The Wave"
       ],
-      "ai_analysis": "โครงสร้างราคาเสียหายหนักและต่ำกว่า EMA200 เกือบ 10% แม้ได้แรงหนุนจากข่าวขยายเวลาพักรบการค้าจีน แต่ต้องรอราคาทะลุยืนเหนือ EMA200 ให้ได้ก่อนจึงจะกลับตัว",
+      "ai_analysis": "แนวโน้มหลักยังเป็นขาลงเพราะราคาอยู่ต่ำกว่าเส้น EMA200 และติดคำสั่งถือเงินสดเพื่อรักษาเงินต้น",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -254,7 +254,7 @@
         "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-25T07:30:51+07:00",
+      "updated_at": "2026-12-28T07:30:54+07:00",
       "weight": 0.0
     }
   }
