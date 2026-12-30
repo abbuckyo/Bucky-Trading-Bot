@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-29T00:31:19+00:00",
-  "last_run_ict": "2026-12-29T07:31:09+07:00",
+  "last_run_utc": "2026-12-30T00:31:18+00:00",
+  "last_run_ict": "2026-12-30T07:31:07+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -0.97,
+    "tip_mom_13612_pct": -0.95,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -0.97% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -0.95% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": -0.04,
-      "NQ=F": 0.04
+      "ES=F": -0.41,
+      "NQ=F": -0.67
     },
-    "description": "NORMAL: ES=F -0.04% | NQ=F +0.04% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F -0.41% | NQ=F -0.67% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -47,30 +47,30 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 67.0,
-      "raw_score": 67.0,
-      "price": 199.37,
-      "chg_pct": -0.26,
-      "dist_ema50_pct": 0.56,
-      "dist_ema200_pct": 1.06,
+      "score": 52.0,
+      "raw_score": 52.0,
+      "price": 198.66,
+      "chg_pct": -0.36,
+      "dist_ema50_pct": 0.19,
+      "dist_ema200_pct": 0.69,
       "bull_stack": false,
-      "rsi": 56.2,
-      "adx": 23.1,
+      "rsi": 54.6,
+      "adx": 21.5,
       "hv20": 18.9,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [],
-      "ai_analysis": "สัญญาณ Canary สั่งถือเงินสดแม้ทรงตัวเหนือ EMA200 โดยต้องรอให้ระบบความเสี่ยงมหภาคปลดล็อกจึงจะกลับเข้าลงทุนได้",
+      "ai_analysis": "คะแนน 52 เต็ม 100 อยู่เหนือเส้นค่าเฉลี่ย 200 วันเล็กน้อย แต่ระบบ Canary สั่งถือเงินสดเพื่อรักษาเงินต้น เงื่อนไขกลับตัวคือดัชนีต้องสร้าง momentum ขาขึ้นชัดเจนและ ADX สูงกว่า 25",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 27.0,
-        "trend_strength": 9.0,
-        "momentum_macd": 12.0,
-        "momentum_rsi": 15.0,
+        "trend_strength": 0.0,
+        "momentum_macd": 11.0,
+        "momentum_rsi": 10.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-29T07:31:10+07:00",
+      "updated_at": "2026-12-30T07:31:08+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,23 +91,23 @@
       },
       "score": 63.0,
       "raw_score": 63.0,
-      "price": 801.3525,
-      "chg_pct": 0.18,
-      "dist_ema50_pct": 0.7,
-      "dist_ema200_pct": 1.31,
+      "price": 799.66,
+      "chg_pct": -0.03,
+      "dist_ema50_pct": 0.49,
+      "dist_ema200_pct": 1.1,
       "bull_stack": false,
-      "rsi": 56.3,
+      "rsi": 55.7,
       "adx": 21.5,
       "hv20": 20.9,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
-        "2027 Outlook: Real Yields On Bonds Temper Our Equities And Tech-Driven View For The S&P 500",
-        "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?"
+        "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
+        "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+        "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends"
       ],
-      "ai_analysis": "ราคาอยู่เหนือ EMA200 เล็กน้อยแต่ติดล็อกเงินสดตามระบบ Canary จะเข้าซื้อได้เมื่อสัญญาณเตือนภัยมหภาคกลับสู่ภาวะปกติ",
+      "ai_analysis": "คะแนน 63 เต็ม 100 ยืนเหนือ EMA200 แต่ติดสัญญาณ Canary หลบภัย 100 เปอร์เซ็นต์ เงื่อนไขกลับตัวคือต้องทะลุแนวต้านสำคัญและ RSI กลับมายืนเหนือ 60",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 27.0,
@@ -116,7 +116,7 @@
         "momentum_rsi": 15.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-29T07:31:11+07:00",
+      "updated_at": "2026-12-30T07:31:09+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -135,34 +135,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 54.0,
-      "raw_score": 54.0,
-      "price": 678.67,
-      "chg_pct": -0.32,
-      "dist_ema50_pct": 1.0,
-      "dist_ema200_pct": 0.54,
+      "score": 25.0,
+      "raw_score": 43.0,
+      "price": 674.72,
+      "chg_pct": -0.58,
+      "dist_ema50_pct": 0.4,
+      "dist_ema200_pct": -0.05,
       "bull_stack": false,
-      "rsi": 56.0,
-      "adx": 18.6,
-      "hv20": 28.0,
+      "rsi": 54.3,
+      "adx": 18.0,
+      "hv20": 27.9,
       "chop_capped": false,
-      "breakdown": false,
-      "breakdown_reason": "",
+      "breakdown": true,
+      "breakdown_reason": "Death-cross: EMA50<EMA200 and Price<EMA200",
       "news": [
-        "2027 Outlook: Real Yields On Bonds Temper Our Equities And Tech-Driven View For The S&P 500",
-        "2027 Market Outlook - I'm Betting On Value Over The S&P 500",
-        "2027: Stagflation Is Becoming A Distinct Possibility"
+        "S&P 500 Outlook For 2027: Don't Count The Bull Market Out Yet",
+        "SCHD And CGDV: My Two-ETF Plan For 2027",
+        "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation"
       ],
-      "ai_analysis": "โมเมนตัมชะลอตัวและติดคำสั่ง Canary ถือเงินสด ต้องรอสัญญาณมหภาคเปิดความเสี่ยงและราคาประคองตัวเหนือ EMA200 ต่อเนื่อง",
+      "ai_analysis": "คะแนน 25 เต็ม 100 โครงสร้างพังจากภาวะ Death-cross และอยู่ต่ำกว่าเส้นค่าเฉลี่ย 200 วัน เงื่อนไขกลับตัวคือราคาต้องเบรกขึ้นมายืนเหนือเส้น EMA200 พร้อมวอลุ่มสนับสนุน",
       "data_source": "yahoo_v8",
       "components": {
-        "trend_structure": 21.0,
+        "trend_structure": 15.0,
         "trend_strength": 3.0,
         "momentum_macd": 11.0,
-        "momentum_rsi": 15.0,
+        "momentum_rsi": 10.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-29T07:31:12+07:00",
+      "updated_at": "2026-12-30T07:31:10+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -181,34 +181,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 20.0,
-      "raw_score": 20.0,
-      "price": 329.02,
-      "chg_pct": -1.03,
-      "dist_ema50_pct": -5.83,
-      "dist_ema200_pct": -12.53,
+      "score": 12.0,
+      "raw_score": 12.0,
+      "price": 324.24,
+      "chg_pct": -1.45,
+      "dist_ema50_pct": -6.93,
+      "dist_ema200_pct": -13.69,
       "bull_stack": false,
-      "rsi": 40.1,
-      "adx": 24.1,
-      "hv20": 24.2,
+      "rsi": 36.9,
+      "adx": 24.6,
+      "hv20": 24.7,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -12.5% below EMA200",
+      "breakdown_reason": "Price -13.7% below EMA200",
       "news": [
-        "2 Beaten-Down ETF Income Opportunities",
-        "Market Outlook 2027: Muted Performance, Competition For Capital, And Basic Materials",
-        "My Near-Perfect 3-ETF Portfolio For Retiring On Dividends"
+        "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking",
+        "2027 S&P 500 Market Outlook: Earnings Growth May Not Be Enough",
+        "A 63-Year-Old Cleaning Out Her Late Father’s Garage Found 35 Gold Coins in His Toolbox. He Paid About $11,197 in 2003, They’re Worth $127,28"
       ],
-      "ai_analysis": "โครงสร้างขาลงชัดเจนและหลุด EMA200 ถึง 12.5% ต้องรอให้ราคากลับมายืนเหนือเส้น EMA200 พร้อม RSI ฟื้นตัวจึงจะน่าสนใจ",
+      "ai_analysis": "คะแนน 12 เต็ม 100 โครงสร้างพังรุนแรงโดยราคาอยู่ต่ำกว่าเส้น EMA200 ถึง 13.7 เปอร์เซ็นต์ เงื่อนไขกลับตัวคือ RSI ต้องกลับขึ้นเหนือ 50 และราคาไต่กลับมายืนเหนือเส้น EMA200 ได้สำเร็จ",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 8.0,
+        "momentum_macd": 0.0,
         "momentum_rsi": 0.0,
         "volatility": 12.0
       },
-      "updated_at": "2026-12-29T07:31:13+07:00",
+      "updated_at": "2026-12-30T07:31:11+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -229,23 +229,23 @@
       },
       "score": 20.0,
       "raw_score": 20.0,
-      "price": 451.88,
-      "chg_pct": 0.72,
-      "dist_ema50_pct": -4.62,
-      "dist_ema200_pct": -8.96,
+      "price": 444.03,
+      "chg_pct": -1.74,
+      "dist_ema50_pct": -6.05,
+      "dist_ema200_pct": -10.44,
       "bull_stack": false,
-      "rsi": 49.8,
-      "adx": 17.8,
-      "hv20": 59.6,
+      "rsi": 47.7,
+      "adx": 16.8,
+      "hv20": 59.5,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -9.0% below EMA200",
+      "breakdown_reason": "Price -10.4% below EMA200",
       "news": [
-        "2027 Outlook: The Market Is Pessimistic On The Wrong Side Of The AI Trade",
-        "Foreign Investors Still Love America, Just Not Its Stocks",
-        "Chips And China (With Cuba)"
+        "I Wouldn't Be Sleeping On A Semiconductor Revival In 2027",
+        "2026 Wrap: AI Pros And Cons (So Far ...) And Advice For 2027",
+        "Update: Big Tech Sends US Equity Indexes Lower as Trump Clears Path for Chip Controls"
       ],
-      "ai_analysis": "โครงสร้างทางเทคนิคพังหลังหลุด EMA200 ลงมา 9.0% เงื่อนไขกลับตัวต้องรอให้ทะลุผ่าน EMA200 และระบบ Canary ยกเลิกสัญญาณเตือน",
+      "ai_analysis": "คะแนน 20 เต็ม 100 โครงสร้างเสียหายหนักเพราะราคาอยู่ต่ำกว่า EMA200 กว่า 10 เปอร์เซ็นต์ เงื่อนไขกลับตัวคือดัชนีกลุ่มเซมิคอนดักเตอร์ต้องสร้างฐานราคาและกลับมายืนเหนือเส้นค่าเฉลี่ย 200 วัน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -254,7 +254,7 @@
         "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-29T07:31:15+07:00",
+      "updated_at": "2026-12-30T07:31:13+07:00",
       "weight": 0.0
     }
   }
