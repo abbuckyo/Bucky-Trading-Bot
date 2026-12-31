@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-30T00:31:18+00:00",
-  "last_run_ict": "2026-12-30T07:31:07+07:00",
+  "last_run_utc": "2026-12-31T00:31:13+00:00",
+  "last_run_ict": "2026-12-31T07:30:51+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -0.95,
+    "tip_mom_13612_pct": -1.0,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -0.95% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -1.00% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": -0.41,
-      "NQ=F": -0.67
+      "ES=F": -0.96,
+      "NQ=F": -0.81
     },
-    "description": "NORMAL: ES=F -0.41% | NQ=F -0.67% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F -0.96% | NQ=F -0.81% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -47,30 +47,32 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 52.0,
-      "raw_score": 52.0,
-      "price": 198.66,
-      "chg_pct": -0.36,
-      "dist_ema50_pct": 0.19,
-      "dist_ema200_pct": 0.69,
+      "score": 41.0,
+      "raw_score": 41.0,
+      "price": 197.1,
+      "chg_pct": -0.79,
+      "dist_ema50_pct": -0.57,
+      "dist_ema200_pct": -0.1,
       "bull_stack": false,
-      "rsi": 54.6,
-      "adx": 21.5,
+      "rsi": 51.1,
+      "adx": 20.5,
       "hv20": 18.9,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
-      "news": [],
-      "ai_analysis": "คะแนน 52 เต็ม 100 อยู่เหนือเส้นค่าเฉลี่ย 200 วันเล็กน้อย แต่ระบบ Canary สั่งถือเงินสดเพื่อรักษาเงินต้น เงื่อนไขกลับตัวคือดัชนีต้องสร้าง momentum ขาขึ้นชัดเจนและ ADX สูงกว่า 25",
+      "news": [
+        "My ETF Watchlist For 2027"
+      ],
+      "ai_analysis": "ดัชนีอยู่ใกล้เส้นค่าเฉลี่ยระยะยาวและโมเมนตัมยังอ่อนแอ สัญญาณหลักใช้กลبرการหลบภัย 100% จนกว่าราคาจะกลับมาืนเหนือเส้น EMA200 ได้อย่างมั่นคง",
       "data_source": "yahoo_v8",
       "components": {
-        "trend_structure": 27.0,
+        "trend_structure": 16.0,
         "trend_strength": 0.0,
         "momentum_macd": 11.0,
         "momentum_rsi": 10.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-30T07:31:08+07:00",
+      "updated_at": "2026-12-31T07:30:52+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -103,11 +105,11 @@
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
-        "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
-        "Microsoft Turned $1,000 Into More Than $7,300 in 10 Years Before Counting Dividends"
+        "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
+        "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+        "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other"
       ],
-      "ai_analysis": "คะแนน 63 เต็ม 100 ยืนเหนือ EMA200 แต่ติดสัญญาณ Canary หลบภัย 100 เปอร์เซ็นต์ เงื่อนไขกลับตัวคือต้องทะลุแนวต้านสำคัญและ RSI กลับมายืนเหนือ 60",
+      "ai_analysis": "ราคายังทรงตัวเหนือเส้น EMA200 เล็กน้อยแต่ติดล็อกคำสั่งหลบภัยตามระบบ เงื่อนไขกลับตัวต้องรอให้ดัชนีทำจุดสูงสุดใหม่และ ADX กลับมาแสดงเทรนด์ขาขึ้นที่แข็งแกร่ง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 27.0,
@@ -116,7 +118,7 @@
         "momentum_rsi": 15.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-30T07:31:09+07:00",
+      "updated_at": "2026-12-31T07:30:53+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -136,33 +138,33 @@
         "corrupt_first_seen_ict": null
       },
       "score": 25.0,
-      "raw_score": 43.0,
-      "price": 674.72,
-      "chg_pct": -0.58,
-      "dist_ema50_pct": 0.4,
-      "dist_ema200_pct": -0.05,
+      "raw_score": 32.0,
+      "price": 669.63,
+      "chg_pct": -0.75,
+      "dist_ema50_pct": -0.34,
+      "dist_ema200_pct": -0.79,
       "bull_stack": false,
-      "rsi": 54.3,
-      "adx": 18.0,
-      "hv20": 27.9,
+      "rsi": 52.2,
+      "adx": 16.8,
+      "hv20": 27.4,
       "chop_capped": false,
       "breakdown": true,
       "breakdown_reason": "Death-cross: EMA50<EMA200 and Price<EMA200",
       "news": [
-        "S&P 500 Outlook For 2027: Don't Count The Bull Market Out Yet",
-        "SCHD And CGDV: My Two-ETF Plan For 2027",
-        "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation"
+        "Anthropic Just Joined Nasdaq-100: Implications For 2027",
+        "Chicago PMI Expands For Fourth Consecutive Month",
+        "ETV: Discount Widens Further During Broader Market Volatility"
       ],
-      "ai_analysis": "คะแนน 25 เต็ม 100 โครงสร้างพังจากภาวะ Death-cross และอยู่ต่ำกว่าเส้นค่าเฉลี่ย 200 วัน เงื่อนไขกลับตัวคือราคาต้องเบรกขึ้นมายืนเหนือเส้น EMA200 พร้อมวอลุ่มสนับสนุน",
+      "ai_analysis": "โครงสร้างราคาเสียหายจากภาวะ Death-cross และอยู่ต่ำกว่าเส้นค่าเฉลี่ยสำคัญ เงื่อนไขกลับตัวต้องรอให้ราคาดีดกลับขึ้นมายืนเหนือเส้น EMA200 พร้อมกับการตัดกันขึ้นของเส้นค่าเฉลี่ยระยะสั้น",
       "data_source": "yahoo_v8",
       "components": {
-        "trend_structure": 15.0,
+        "trend_structure": 4.0,
         "trend_strength": 3.0,
         "momentum_macd": 11.0,
         "momentum_rsi": 10.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-30T07:31:10+07:00",
+      "updated_at": "2026-12-31T07:30:55+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -183,23 +185,23 @@
       },
       "score": 12.0,
       "raw_score": 12.0,
-      "price": 324.24,
-      "chg_pct": -1.45,
-      "dist_ema50_pct": -6.93,
-      "dist_ema200_pct": -13.69,
+      "price": 322.23,
+      "chg_pct": -0.62,
+      "dist_ema50_pct": -7.24,
+      "dist_ema200_pct": -14.1,
       "bull_stack": false,
-      "rsi": 36.9,
-      "adx": 24.6,
+      "rsi": 35.6,
+      "adx": 25.4,
       "hv20": 24.7,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -13.7% below EMA200",
+      "breakdown_reason": "Price -14.1% below EMA200",
       "news": [
-        "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking",
-        "2027 S&P 500 Market Outlook: Earnings Growth May Not Be Enough",
-        "A 63-Year-Old Cleaning Out Her Late Father’s Garage Found 35 Gold Coins in His Toolbox. He Paid About $11,197 in 2003, They’re Worth $127,28"
+        "His Father Paid About $8,411 for 15 Gold Coins in 2006 and Hid Them in a Hollowed-Out Book. His 67-Year-Old Son Found Them Worth $54,551, an",
+        "Wall Street's Gold Comeback Bet Hinges on One Big Risk",
+        "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking"
       ],
-      "ai_analysis": "คะแนน 12 เต็ม 100 โครงสร้างพังรุนแรงโดยราคาอยู่ต่ำกว่าเส้น EMA200 ถึง 13.7 เปอร์เซ็นต์ เงื่อนไขกลับตัวคือ RSI ต้องกลับขึ้นเหนือ 50 และราคาไต่กลับมายืนเหนือเส้น EMA200 ได้สำเร็จ",
+      "ai_analysis": "ราคาอยู่ต่ำกว่าเส้น EMA200 มากถึง 14.1% และโมเมนตัมเป็นขาลงชัดเจน เงื่อนไขกลับตัวต้องรอแรงซื้อกลับมหาศาลเพื่อผลักดันทดสอบเส้น EMA200 อีกครั้ง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -208,7 +210,7 @@
         "momentum_rsi": 0.0,
         "volatility": 12.0
       },
-      "updated_at": "2026-12-30T07:31:11+07:00",
+      "updated_at": "2026-12-31T07:30:56+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -229,23 +231,23 @@
       },
       "score": 20.0,
       "raw_score": 20.0,
-      "price": 444.03,
-      "chg_pct": -1.74,
-      "dist_ema50_pct": -6.05,
-      "dist_ema200_pct": -10.44,
+      "price": 437.14,
+      "chg_pct": -1.55,
+      "dist_ema50_pct": -7.2,
+      "dist_ema200_pct": -11.7,
       "bull_stack": false,
-      "rsi": 47.7,
-      "adx": 16.8,
-      "hv20": 59.5,
+      "rsi": 45.9,
+      "adx": 16.2,
+      "hv20": 57.8,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -10.4% below EMA200",
+      "breakdown_reason": "Price -11.7% below EMA200",
       "news": [
-        "I Wouldn't Be Sleeping On A Semiconductor Revival In 2027",
-        "2026 Wrap: AI Pros And Cons (So Far ...) And Advice For 2027",
-        "Update: Big Tech Sends US Equity Indexes Lower as Trump Clears Path for Chip Controls"
+        "My 2027 Hot Take: Semis Unlikely To See New ATHs",
+        "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+        "Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields"
       ],
-      "ai_analysis": "คะแนน 20 เต็ม 100 โครงสร้างเสียหายหนักเพราะราคาอยู่ต่ำกว่า EMA200 กว่า 10 เปอร์เซ็นต์ เงื่อนไขกลับตัวคือดัชนีกลุ่มเซมิคอนดักเตอร์ต้องสร้างฐานราคาและกลับมายืนเหนือเส้นค่าเฉลี่ย 200 วัน",
+      "ai_analysis": "กลุ่มเซมิคอนดักเตอร์ร่วงหลุดต่ำกว่าเส้น EMA200 กว่า 11% และโครงสร้างพังเสียหาย เงื่อนไขกลับตัวคือต้องสร้างฐานราคาใหม่และกลับมายืนเหนือเส้น EMA200 ให้ได้ก่อน",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
@@ -254,7 +256,7 @@
         "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-30T07:31:13+07:00",
+      "updated_at": "2026-12-31T07:30:57+07:00",
       "weight": 0.0
     }
   }
