@@ -1,17 +1,17 @@
 {
   "status": "WATCH",
-  "k": 0.75,
-  "timestamp": "2026-12-31T00:32:47Z",
+  "k": 0.5,
+  "timestamp": "2027-01-01T00:33:12Z",
   "signal_health": {
     "status": "WATCH",
-    "k": 0.75,
-    "k_state": 0.75,
+    "k": 0.5,
+    "k_state": 0.5,
     "k_dd": 1.0,
-    "n_warnings": 1,
-    "s_sr": 1,
-    "sharpe_60d": 0.4298,
-    "sharpe_120d": -1.5395,
-    "current_drawdown": -0.0472,
+    "n_warnings": 2,
+    "s_sr": 2,
+    "sharpe_60d": -0.1697,
+    "sharpe_120d": -1.6561,
+    "current_drawdown": -0.0508,
     "max_drawdown": -0.1006,
     "drawdown_breach": false
   }
