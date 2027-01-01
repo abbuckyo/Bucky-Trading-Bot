@@ -1,23 +1,23 @@
 {
   "version": 3.1,
-  "last_run_utc": "2026-12-31T00:31:13+00:00",
-  "last_run_ict": "2026-12-31T07:30:51+07:00",
+  "last_run_utc": "2027-01-01T00:31:32+00:00",
+  "last_run_ict": "2027-01-01T07:31:00+07:00",
   "require_manual_confirm": true,
   "pending_approvals": {},
   "canary": {
     "ticker": "TIP",
-    "tip_mom_13612_pct": -1.0,
+    "tip_mom_13612_pct": -1.44,
     "canary_ok": false,
-    "description": "TIP 13612 Mom: -1.00% (RED: 100% Cash Park Enforced)"
+    "description": "TIP 13612 Mom: -1.44% (RED: 100% Cash Park Enforced)"
   },
   "futures_guard": {
     "triggered": false,
     "guard_status": "ok",
     "data": {
-      "ES=F": -0.96,
-      "NQ=F": -0.81
+      "ES=F": -1.16,
+      "NQ=F": -1.25
     },
-    "description": "NORMAL: ES=F -0.96% | NQ=F -0.81% (สภาวะตลาดล่วงหน้าปกติ)"
+    "description": "NORMAL: ES=F -1.16% | NQ=F -1.25% (สภาวะตลาดล่วงหน้าปกติ)"
   },
   "portfolio": {
     "equity_weight": 0.0,
@@ -47,15 +47,15 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 41.0,
-      "raw_score": 41.0,
-      "price": 197.1,
-      "chg_pct": -0.79,
-      "dist_ema50_pct": -0.57,
-      "dist_ema200_pct": -0.1,
+      "score": 36.0,
+      "raw_score": 36.0,
+      "price": 195.79,
+      "chg_pct": -0.66,
+      "dist_ema50_pct": -1.19,
+      "dist_ema200_pct": -0.75,
       "bull_stack": false,
-      "rsi": 51.1,
-      "adx": 20.5,
+      "rsi": 48.3,
+      "adx": 20.3,
       "hv20": 18.9,
       "chop_capped": false,
       "breakdown": false,
@@ -63,16 +63,16 @@
       "news": [
         "My ETF Watchlist For 2027"
       ],
-      "ai_analysis": "ดัชนีอยู่ใกล้เส้นค่าเฉลี่ยระยะยาวและโมเมนตัมยังอ่อนแอ สัญญาณหลักใช้กลبرการหลบภัย 100% จนกว่าราคาจะกลับมาืนเหนือเส้น EMA200 ได้อย่างมั่นคง",
+      "ai_analysis": "คะแนนต่ำกว่าเกณฑ์และอยู่ใต้เส้น EMA200 สัญญาณ Canary สั่งถือเงินสด 100% เงื่อนไขกลับตัวคือราคาต้องทะลุกลับขึ้นยืนเหนือเส้น EMA200 ได้อย่างมั่นคง",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 16.0,
         "trend_strength": 0.0,
         "momentum_macd": 11.0,
-        "momentum_rsi": 10.0,
+        "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-31T07:30:52+07:00",
+      "updated_at": "2027-01-01T07:31:01+07:00",
       "weight": 0.0
     },
     "SCBS&P500E": {
@@ -91,34 +91,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 63.0,
-      "raw_score": 63.0,
-      "price": 799.66,
-      "chg_pct": -0.03,
-      "dist_ema50_pct": 0.49,
-      "dist_ema200_pct": 1.1,
+      "score": 43.0,
+      "raw_score": 43.0,
+      "price": 795.37,
+      "chg_pct": -0.54,
+      "dist_ema50_pct": -0.04,
+      "dist_ema200_pct": 0.55,
       "bull_stack": false,
-      "rsi": 55.7,
-      "adx": 21.5,
+      "rsi": 53.5,
+      "adx": 20.3,
       "hv20": 20.9,
       "chop_capped": false,
       "breakdown": false,
       "breakdown_reason": "",
       "news": [
-        "Baidu Stock Trades for Less Than Its Net Cash and Investments. Buy the Dip?",
-        "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
-        "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other"
+        "Roth Conversions: Your Tax Bracket Is Only A Start",
+        "AI Boom Or Bust? Plan $1 Million For Both",
+        "Growth May Slow. Is Your S&P 500 Fund Safe?"
       ],
-      "ai_analysis": "ราคายังทรงตัวเหนือเส้น EMA200 เล็กน้อยแต่ติดล็อกคำสั่งหลบภัยตามระบบ เงื่อนไขกลับตัวต้องรอให้ดัชนีทำจุดสูงสุดใหม่และ ADX กลับมาแสดงเทรนด์ขาขึ้นที่แข็งแกร่ง",
+      "ai_analysis": "โมเมนตัมอ่อนแรงและหลุดโซนปลอดภัย สัญญาณ Canary สั่งล็อกหลบภัยถือเงินสด 100% เงื่อนไขกลับตัวคือดัชนีต้องสร้างจุดสูงสุดใหม่และยืนเหนือเส้นแนวโน้มหลัก",
       "data_source": "yahoo_v8",
       "components": {
-        "trend_structure": 27.0,
+        "trend_structure": 16.0,
         "trend_strength": 9.0,
-        "momentum_macd": 12.0,
-        "momentum_rsi": 15.0,
+        "momentum_macd": 8.0,
+        "momentum_rsi": 10.0,
         "volatility": 0.0
       },
-      "updated_at": "2026-12-31T07:30:53+07:00",
+      "updated_at": "2027-01-01T07:31:02+07:00",
       "weight": 0.0
     },
     "SCBNDQ(E)": {
@@ -138,33 +138,33 @@
         "corrupt_first_seen_ict": null
       },
       "score": 25.0,
-      "raw_score": 32.0,
-      "price": 669.63,
-      "chg_pct": -0.75,
-      "dist_ema50_pct": -0.34,
-      "dist_ema200_pct": -0.79,
+      "raw_score": 27.0,
+      "price": 662.52,
+      "chg_pct": -1.06,
+      "dist_ema50_pct": -1.35,
+      "dist_ema200_pct": -1.83,
       "bull_stack": false,
-      "rsi": 52.2,
-      "adx": 16.8,
-      "hv20": 27.4,
+      "rsi": 49.2,
+      "adx": 16.0,
+      "hv20": 27.6,
       "chop_capped": false,
       "breakdown": true,
       "breakdown_reason": "Death-cross: EMA50<EMA200 and Price<EMA200",
       "news": [
-        "Anthropic Just Joined Nasdaq-100: Implications For 2027",
-        "Chicago PMI Expands For Fourth Consecutive Month",
-        "ETV: Discount Widens Further During Broader Market Volatility"
+        "Where's Santa? Why Stocks Stumbled To End 2026 And What's Next In 2027",
+        "Prepare For New Lows",
+        "Why More Fed Rate Hikes Don't Derail My Bullish 2027 Outlook"
       ],
-      "ai_analysis": "โครงสร้างราคาเสียหายจากภาวะ Death-cross และอยู่ต่ำกว่าเส้นค่าเฉลี่ยสำคัญ เงื่อนไขกลับตัวต้องรอให้ราคาดีดกลับขึ้นมายืนเหนือเส้น EMA200 พร้อมกับการตัดกันขึ้นของเส้นค่าเฉลี่ยระยะสั้น",
+      "ai_analysis": "โครงสร้างพังทลายเกิด Death-cross ชัดเจน สัญญาณ Canary สั่งถือเงินสด 100% เพื่อรักษาเงินต้น เงื่อนไขกลับตัวคือเส้น EMA50 ต้องตัดกลับขึ้นเหนือเส้น EMA200",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 4.0,
         "trend_strength": 3.0,
         "momentum_macd": 11.0,
-        "momentum_rsi": 10.0,
+        "momentum_rsi": 5.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-31T07:30:55+07:00",
+      "updated_at": "2027-01-01T07:31:03+07:00",
       "weight": 0.0
     },
     "SCBGOLDE": {
@@ -183,34 +183,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 12.0,
-      "raw_score": 12.0,
-      "price": 322.23,
-      "chg_pct": -0.62,
-      "dist_ema50_pct": -7.24,
-      "dist_ema200_pct": -14.1,
+      "score": 16.0,
+      "raw_score": 16.0,
+      "price": 326.88,
+      "chg_pct": 1.44,
+      "dist_ema50_pct": -5.68,
+      "dist_ema200_pct": -12.75,
       "bull_stack": false,
-      "rsi": 35.6,
-      "adx": 25.4,
+      "rsi": 40.8,
+      "adx": 25.5,
       "hv20": 24.7,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -14.1% below EMA200",
+      "breakdown_reason": "Price -12.7% below EMA200",
       "news": [
-        "His Father Paid About $8,411 for 15 Gold Coins in 2006 and Hid Them in a Hollowed-Out Book. His 67-Year-Old Son Found Them Worth $54,551, an",
-        "Wall Street's Gold Comeback Bet Hinges on One Big Risk",
-        "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking"
+        "Macro Insights: The Great Market Reversal Vs. 2027 Crash Risks, And Where Capital Is Heading Next",
+        "I Got 3 Big Bets Wrong In 2026: What I Learned",
+        "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are W"
       ],
-      "ai_analysis": "ราคาอยู่ต่ำกว่าเส้น EMA200 มากถึง 14.1% และโมเมนตัมเป็นขาลงชัดเจน เงื่อนไขกลับตัวต้องรอแรงซื้อกลับมหาศาลเพื่อผลักดันทดสอบเส้น EMA200 อีกครั้ง",
+      "ai_analysis": "ราคาดิ่งต่ำกว่าเส้น EMA200 มากกว่า 12 เปอร์เซ็นต์ สัญญาณ Canary สั่งถือเงินสด 100% เงื่อนไขกลับตัวคือราคาทองคำต้องฟื้นตัวกลับมายืนเหนือเส้น EMA200 สำเร็จ",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 0.0,
-        "momentum_macd": 0.0,
+        "momentum_macd": 4.0,
         "momentum_rsi": 0.0,
         "volatility": 12.0
       },
-      "updated_at": "2026-12-31T07:30:56+07:00",
+      "updated_at": "2027-01-01T07:31:04+07:00",
       "weight": 0.0
     },
     "SCBSEMI(E)": {
@@ -229,34 +229,34 @@
         "corrupt_last_date": null,
         "corrupt_first_seen_ict": null
       },
-      "score": 20.0,
-      "raw_score": 20.0,
-      "price": 437.14,
-      "chg_pct": -1.55,
-      "dist_ema50_pct": -7.2,
-      "dist_ema200_pct": -11.7,
+      "score": 15.0,
+      "raw_score": 15.0,
+      "price": 431.04,
+      "chg_pct": -1.4,
+      "dist_ema50_pct": -8.19,
+      "dist_ema200_pct": -12.82,
       "bull_stack": false,
-      "rsi": 45.9,
-      "adx": 16.2,
-      "hv20": 57.8,
+      "rsi": 44.3,
+      "adx": 16.0,
+      "hv20": 57.4,
       "chop_capped": false,
       "breakdown": true,
-      "breakdown_reason": "Price -11.7% below EMA200",
+      "breakdown_reason": "Price -12.8% below EMA200",
       "news": [
-        "My 2027 Hot Take: Semis Unlikely To See New ATHs",
-        "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-        "Update: US Equity Indexes Fall as Chipmakers Soft Amid Thin Trading Volumes, Higher Treasury Yields"
+        "My Top Three Tech Stocks For 2027",
+        "Is The AI Bubble Actually A Bubble?",
+        "SOXX: Up 40%, Down 35%, But Just Getting Started"
       ],
-      "ai_analysis": "กลุ่มเซมิคอนดักเตอร์ร่วงหลุดต่ำกว่าเส้น EMA200 กว่า 11% และโครงสร้างพังเสียหาย เงื่อนไขกลับตัวคือต้องสร้างฐานราคาใหม่และกลับมายืนเหนือเส้น EMA200 ให้ได้ก่อน",
+      "ai_analysis": "โครงสร้างราคาเสียหายหนักอยู่ใต้เส้น EMA200 สัญญาณ Canary สั่งถือเงินสด 100% ป้องกันความเสี่ยงขาลง เงื่อนไขกลับตัวคือดัชนีกลุ่มเซมิคอนดักเตอร์ต้องกลับมายืนเหนือเส้น EMA200",
       "data_source": "yahoo_v8",
       "components": {
         "trend_structure": 0.0,
         "trend_strength": 3.0,
         "momentum_macd": 8.0,
-        "momentum_rsi": 5.0,
+        "momentum_rsi": 0.0,
         "volatility": 4.0
       },
-      "updated_at": "2026-12-31T07:30:57+07:00",
+      "updated_at": "2027-01-01T07:31:06+07:00",
       "weight": 0.0
     }
   }
